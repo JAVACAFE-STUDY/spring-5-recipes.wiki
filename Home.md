@@ -8,7 +8,7 @@
 * 1-6. Build a Spring Application with the Gradle Wrapper
 ## Chapter 2: Spring Core Tasks
 * [레시피 2-1 자바로 POJO 구성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2-1-%EC%9E%90%EB%B0%94%EB%A1%9C-POJO-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
-* 2-2. Create POJOs by Invoking a Constructor
+* [레시피 2-2 생성자 호출해서 POJO 생성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2-2-%EC%83%9D%EC%84%B1%EC%9E%90-%ED%98%B8%EC%B6%9C%ED%95%B4%EC%84%9C-POJO-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 * ....
 * [레시피 2-17 AspectJ 포인트컷 표현식 작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2_17-AspectJ-%ED%8F%AC%EC%9D%B8%ED%8A%B8%EC%BB%B7-%ED%91%9C%ED%98%84%EC%8B%9D-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 * [레시피 2-18 인트로덕션을 이용해 POJO에 기능 더하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2_18-%EC%9D%B8%ED%8A%B8%EB%A1%9C%EB%8D%95%EC%85%98%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%B4-POJO%EC%97%90-%EA%B8%B0%EB%8A%A5-%EB%8D%94%ED%95%98%EA%B8%B0)

@@ -7,7 +7,7 @@
 * 1-5. Build a Spring Application with the Gradle Command-Line Interface
 * 1-6. Build a Spring Application with the Gradle Wrapper
 ## Chapter 2: Spring Core Tasks
-* 2-1. Use a Java Config to Configure POJOs
+* 2-1. [레시피 2-1 자바로 POJO 구성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2-1-%EC%9E%90%EB%B0%94%EB%A1%9C-POJO-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
 * 2-2. Create POJOs by Invoking a Constructor
 * ....
 * [레시피 2-17 AspectJ 포인트컷 표현식 작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2_17-AspectJ-%ED%8F%AC%EC%9D%B8%ED%8A%B8%EC%BB%B7-%ED%91%9C%ED%98%84%EC%8B%9D-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)

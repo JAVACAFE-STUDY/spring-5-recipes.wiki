@@ -11,7 +11,7 @@
 * [[레시피 2-2] 생성자 호출해서 POJO 생성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2-2-%EC%83%9D%EC%84%B1%EC%9E%90-%ED%98%B8%EC%B6%9C%ED%95%B4%EC%84%9C-POJO-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 * [[레시피 2-3] POJO 레퍼런스와 자동 연결을 이용해 다르 POJO와 상호 작용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2-3--POJO-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4%EC%99%80-%EC%9E%90%EB%8F%99-%EC%97%B0%EA%B2%B0%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EB%8B%A4%EB%A5%B4-POJO%EC%99%80-%EC%83%81%ED%98%B8-%EC%9E%91%EC%9A%A9%ED%95%98%EA%B8%B0)
 * [레시피 2-4] @Resource와 @Inject를 붙여 POJO 자동 연결하기
-* [레시피 2-5] @Scope를 붙여 POJO 스코프 지정하기
+* [[레시피 2-5] @Scope를 붙여 POJO 스코프 지정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/@Scope%EB%A5%BC-%EB%B6%99%EC%97%AC-POJO-%EC%8A%A4%EC%BD%94%ED%94%84-%EC%A7%80%EC%A0%95%ED%95%98%EA%B8%B0)
 * [레시피 2-6] 외부 리소스(텍스트, XML, 프로퍼티, 이미지 파일)의 데이터 사용하기
 * [레시피 2-7] 프로퍼티 파일에서 로케일마다 다른 다국어 메시지를 해석하기
 * [레시피 2-8] 애너테이션을 이용해 POJO 초기화/폐기 커스터마이징하기

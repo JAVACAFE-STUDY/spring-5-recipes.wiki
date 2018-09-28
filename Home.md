@@ -18,7 +18,7 @@
 * [[레시피 2-9] 후처리기를 만들어 POJO 검증/수정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B2-9%5D-%ED%9B%84%EC%B2%98%EB%A6%AC%EA%B8%B0%EB%A5%BC-%EB%A7%8C%EB%93%A4%EC%96%B4-POJO-%EA%B2%80%EC%A6%9D-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 * [[레시피 2-10] 팩토리(정적 메서드, 인스턴스 메서드, 스프링 FactoryBean)로 POJO 생성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B2-10%5D-%ED%8C%A9%ED%86%A0%EB%A6%AC(%EC%A0%95%EC%A0%81-%EB%A9%94%EC%84%9C%EB%93%9C,-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%EB%A9%94%EC%84%9C%EB%93%9C,-%EC%8A%A4%ED%94%84%EB%A7%81-FactoryBean)%EB%A1%9C-POJO-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 * [[레시피 2-11] 스프링 환경 및 프로파일마다 다른 POJO 로드하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B2-11%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%ED%99%98%EA%B2%BD-%EB%B0%8F-%ED%94%84%EB%A1%9C%ED%8C%8C%EC%9D%BC%EB%A7%88%EB%8B%A4-%EB%8B%A4%EB%A5%B8-POJO-%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0) 
-* [레시피 2-12] POJO에게 IoC 컨테이너 리소스 알려주기 
+* [[레시피 2-12] POJO에게 IoC 컨테이너 리소스 알려주기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B2-12%5D-POJO%EC%97%90%EA%B2%8C-IoC-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%EB%A6%AC%EC%86%8C%EC%8A%A4-%EC%95%8C%EB%A0%A4%EC%A3%BC%EA%B8%B0)  
 * [레시피 2-13] 애너테이션을 활용해 애스펙트 지향 프로그래밍하기 
 * [레시피 2-14] 조인포인트 정보 가져오기 
 * [레시피 2-15] @Order로 애스펙트 우선순위 설정하기 

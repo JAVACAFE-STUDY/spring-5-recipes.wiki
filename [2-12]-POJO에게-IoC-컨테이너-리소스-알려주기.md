@@ -16,7 +16,7 @@
 
 # 풀이 
 BeanName을 POJO 클래스에서 인지할 수 있게한다.
-<pre><code>
+```java
 // 쇼핑몰 애플리케이션에서 Cashier 클래스의 POJO 인스턴스가 자신의 빈 이름을 인지하려면 이 클래스가 BeanNameAware 인터페이스를 구현하도록 수정
    public class Cashier implements BeanNameAware {
       private String fileName;
@@ -25,9 +25,9 @@ BeanName을 POJO 클래스에서 인지할 수 있게한다.
           this.fileName = beanName;
       }
    }
-</pre></code>
+```
 
-<pre><code>
+```java
 // 빈 이름이 주입되면 그 값을 이용해 빈 이름이 필수인 다른 연관 작업을 수행
 @Bean(initMethod="openFile", destroyMethod="closeFile")
 public Cashier cashier() {
@@ -36,4 +36,4 @@ public Cashier cashier() {
    cashier.setPath(path);
    return cashier;
 }
-</code></pre>
+```

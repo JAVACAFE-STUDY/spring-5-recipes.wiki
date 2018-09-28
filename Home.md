@@ -1,12 +1,12 @@
 # Spring 5 Receipes
-### Chapter 1: Spring Development Tools
-* [1-1. Build a Spring Application with the Spring Tool Suite](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/Build-a-Spring-Application-with-the-Spring-Tool-Suite)
-* 1-2. Build a Spring Application with the IntelliJ IDE
-* 1-3. Build a Spring Application with the Maven Command-Line Interface
-* 1-4. Build a Spring Application with the Maven Wrapper
-* 1-5. Build a Spring Application with the Gradle Command-Line Interface
-* 1-6. Build a Spring Application with the Gradle Wrapper
-## Chapter 2: Spring Core Tasks
+### CHAPTER 1 스프링 개발 툴 
+* [레시피 1-1] STS로 스프링 애플리케이션 빌드하기 
+* [레시피 1-2] 인텔리제이로 스프링 애플리케이션 빌드하기 
+* [레시피 1-3] 메이븐 CLI로 스프링 애플리케이션 빌드하기 
+* [레시피 1-4] 메이븐 래퍼로 스프링 애플리케이션 빌드하기 
+* [레시피 1-5] 그레이들 CLI로 스프링 애플리케이션 빌드하기 
+* [레시피 1-6] 그레이들 래퍼로 스프링 애플리케이션 빌드하기 
+## CHAPTER 2 스프링 코어
 * [[레시피 2-1] 자바로 POJO 구성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2-1-%EC%9E%90%EB%B0%94%EB%A1%9C-POJO-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
 * [[레시피 2-2] 생성자 호출해서 POJO 생성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2-2-%EC%83%9D%EC%84%B1%EC%9E%90-%ED%98%B8%EC%B6%9C%ED%95%B4%EC%84%9C-POJO-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 * [[레시피 2-3] POJO 레퍼런스와 자동 연결을 이용해 다르 POJO와 상호 작용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2-3--POJO-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4%EC%99%80-%EC%9E%90%EB%8F%99-%EC%97%B0%EA%B2%B0%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EB%8B%A4%EB%A5%B4-POJO%EC%99%80-%EC%83%81%ED%98%B8-%EC%9E%91%EC%9A%A9%ED%95%98%EA%B8%B0)

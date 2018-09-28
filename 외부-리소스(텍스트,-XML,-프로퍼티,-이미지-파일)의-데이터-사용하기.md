@@ -4,10 +4,9 @@
 
 ## 해결책
 스프링에서는 **@PorpertySource** 어노테이션을 이용하여 .properties 파일의 내용을 가져와 bean 프로퍼티에 설정할 수 있다.
-<br/>
 또한, Resource loader mechanism을 통해 다양한 외부 리소스를 조회할 수 있는 통합 Resource 인터페이스를 제공한다. 
 <br/>
-이때, 파라미터로 받게 되는 resource 경로는 prefix를 이용하여 구별된다.
+이때 파라미터로 받게 되는 resource 경로는 prefix를 이용하여 구별된다.
 * 파일 시스템으로부터 리소스를 로드할 경우 **file** prefix
 * 클래스 경로로 부터 리소스를 로드할 경우 **classpath** prefix
 * 웹으로부터 리소스를 로드할 경우 **URL 경로**를 지정
@@ -77,7 +76,6 @@ package com.apress.springrecipes.shop;
 import org.springframework.core.io.Resource;
 ...
 import javax.annotation.PostConstruct;
-
 public class BannerLoader {
 
   private Resource banner;
@@ -122,10 +120,14 @@ public class ShopConfiguration {
   }
 }
 ```
+
+#### 스프링 Resource mechanism을 직접 사용하기
+
 ```java
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.core.io.support.PropertiesLoaderUtils;
 ...
+
 ...
 public class Main {
   public static void main(String[] args) throws Exception {
@@ -137,4 +139,3 @@ public class Main {
   }
 }
 ```
-

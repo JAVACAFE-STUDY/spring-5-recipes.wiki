@@ -139,3 +139,10 @@ public class Main {
   }
 }
 ```
+
+```java
+//파일 시스템에 있는 외부 리소스
+Resource resource = new FileSystemResource("c:/shop/banner.txt")
+//URL을 통한 외부 리소스
+Resource resource = new UrlResource("http://www.apress.com/")
+```

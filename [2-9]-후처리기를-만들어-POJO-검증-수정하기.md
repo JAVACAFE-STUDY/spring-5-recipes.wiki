@@ -12,7 +12,7 @@
 * 애플리케이션을 디버깅하거나 빈마다 프로퍼티값이 올바른지 확인
 
 <pre>
-<code class="sql">
+<code>
 //모든 빈 인스턴스를 처리하는 후처리기 생성하기
 @Component
 public class AuditCheckBeanPostProcessor implements BeanProcessor {

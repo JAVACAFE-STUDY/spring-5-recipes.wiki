@@ -13,9 +13,10 @@
 
 <pre>
 <code>
+//모든 빈을 전부 실행 
 //모든 빈 인스턴스를 처리하는 후처리기 생성하기
 @Component
-public class AuditCheckBeanPostProcessor implements BeanProcessor {
+public class AuditCheckBeanPostProcessor implements BeanPostProcessor {
     @Override
     public Object postProcessBeforeInitialization(Object bean, String beanName) throws BeansException {
        System.out.println("In AuditCheckBeanPostProcessor.postProcessBeforeInitialization, "+" processing bean type: " 
@@ -25,6 +26,53 @@ public class AuditCheckBeanPostProcessor implements BeanProcessor {
     @Override
     public Object postProcessAfterInitialization(Object bean, String beanName) throws BeanException {
         return bean;
+    }
+}
+</code>
+</pre>
+
+
+<pre>
+<code>
+//Product인 빈 타입만
+//주어진 인스턴스만 처리하는 후처리기 생성하기
+@Component
+public class ProductCheckBeanPostProcessor implements BeanPostProcessor {
+    @Override
+    public Object postProcessBeforeInitialization(Object bean, String beanName) throws BeansException {
+       if(bean instanceof Product) {
+       String productName = ((Product) bean).getName();
+       System.out.println("In ProductCheckBeanPostProcessor.postProcessBeforeInitialization, "+" processing Product: " + 
+       productName);
+       }
+       return bean;
+    }
+    @Override
+    public Object postProcessAfterInitialization(Object bean, String beanName) throws BeanException {
+        if(bean instanceof Product) {
+            String productName = ((Product) bean).getName();
+            System.out.println("In ProductCheckBeanPostProcessor.postProcessBeforeInitialization, "+" processing Product: " 
+            + productName);       
+        }
+        return bean;
+    }
+}
+</code>
+</pre>
+
+
+<pre>
+<code>
+// @Required로 프로퍼티 검사하기 
+// 프로퍼티 값이 null이면 exception 발생 
+public class SequenceGenerator {
+    @Required
+    public void setPrefixGenerator(PrefixGenerator prefixGenerator) {
+        this.prefixGenerator = prefixGenerator;
+    }
+    @Required
+    public void setSuffix(String suffix) {
+        this.suffix = suffix;
     }
 }
 </code>

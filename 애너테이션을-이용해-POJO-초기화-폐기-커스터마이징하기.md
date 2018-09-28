@@ -109,6 +109,49 @@ public class Cashier {
   }
 }
 ```
+#### POJO Lazy 초기화 정의하기
+```java
+package com.apress.springrecipes.shop;
+...
+import org.springframework.stereotype.Component;
+import org.springframework.context.annotation.Scope;
+import org.springframework.context.annotation.Lazy;
 
+@Component
+@Scope("prototype")
+@Lazy
+public class ShoppingCart {
+  private List<Product> items = new ArrayList<>();
+  
+  public void addItem(Product item) {
+    items.add(item);
+  }
+  
+  public List<Product> getItems() {
+    return items;
+  }
+}
+```
+#### POJO들 간에 디펜던시 정의하기
+```java
+package com.apress.springrecipes.sequence.config;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.DependsOn;
+import org.springframework.context.annotation.Configuration;
+import com.apress.springrecipes.sequence.DatePrefixGenerator;
+import com.apress.springrecipes.sequence.NumberPrefixGenerator;
+import com.apress.springrecipes.sequence.SequenceGenerator;
 
+@Configuration
+public class SequenceConfiguration {
 
+  @Bean
+  @DependsOn("datePrefixGenerator")
+  public SequenceGenerator sequenceGenerator() {
+    SequenceGenerator sequence= new SequenceGenerator();
+    sequence.setInitial(100000);
+    sequence.setSuffix("A");
+    return sequence;
+  }
+}
+```

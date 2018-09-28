@@ -11,8 +11,8 @@
 * 빈이 잘 생성되었는지 하나하나 검사 
 * 애플리케이션을 디버깅하거나 빈마다 프로퍼티값이 올바른지 확인
 
-<pre>
-<code>
+
+```java
 //모든 빈을 전부 실행 
 //모든 빈 인스턴스를 처리하는 후처리기 생성하기
 @Component
@@ -28,12 +28,9 @@ public class AuditCheckBeanPostProcessor implements BeanPostProcessor {
         return bean;
     }
 }
-</code>
-</pre>
+```
 
-
-<pre>
-<code>
+```java
 //Product인 빈 타입만
 //주어진 인스턴스만 처리하는 후처리기 생성하기
 @Component
@@ -57,12 +54,10 @@ public class ProductCheckBeanPostProcessor implements BeanPostProcessor {
         return bean;
     }
 }
-</code>
-</pre>
+```
 
 
-<pre>
-<code>
+```java
 // @Required로 프로퍼티 검사하기 
 // 프로퍼티 값이 null이면 exception 발생 
 public class SequenceGenerator {
@@ -75,5 +70,4 @@ public class SequenceGenerator {
         this.suffix = suffix;
     }
 }
-</code>
-</pre>
+```

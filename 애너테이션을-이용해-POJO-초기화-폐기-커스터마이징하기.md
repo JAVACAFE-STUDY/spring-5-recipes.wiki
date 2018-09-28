@@ -104,7 +104,7 @@ public class Cashier {
   }
   
   @PreDestroy
-    public void closeFile() throws IOException {
+  public void closeFile() throws IOException {
     writer.close();
   }
 }

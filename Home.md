@@ -38,9 +38,9 @@
 * [레시피 3-1] 간단한 스프링 MVC 웹 애플리케이션 개발하기
 * [레시피 3-2] @RequestMapping에서 요청 매핑하기
 * [레시피 3-3] 핸들러 인터셉터로 요청 가로채기
-* [레시피 3-4] 유저 로케일 해석하기
-* [레시피 3-5] 로케일별 텍스트 메시지 외부화하기
-* [레시피 3-6] 이름으로 뷰 해석하기
+* [[레시피 3-4] 유저 로케일 해석하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-3_4-%EC%9C%A0%EC%A0%80-%EB%A1%9C%EC%BC%80%EC%9D%BC-%ED%95%B4%EC%84%9D%ED%95%98%EA%B8%B0)
+* [[레시피 3-5] 로케일별 텍스트 메시지 외부화하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-3_5-%EB%A1%9C%EC%BC%80%EC%9D%BC%EB%B3%84-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%99%B8%EB%B6%80%ED%99%94%ED%95%98%EA%B8%B0)
+* [[레시피 3-6] 이름으로 뷰 해석하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-3_6-%EC%9D%B4%EB%A6%84%EC%9C%BC%EB%A1%9C-%EB%B7%B0-%ED%95%B4%EC%84%9D%ED%95%98%EA%B8%B0)
 * [레시피 3-7] 뷰와 콘텐트 협상 활용하기
 * [레시피 3-8] 뷰에 예외 매핑하기
 * [레시피 3-9] 컨트롤러에서 폼 처리하기

@@ -3,7 +3,7 @@
 
 ## 해결책 
 
-* 
+* ![](https://img1.daumcdn.net/thumb/R720x0.q80/?scode=mtistory&fname=http%3A%2F%2Fcfile5.uf.tistory.com%2Fimage%2F146CEE444DB459BA05B0F4)
 
 ## 풀이 
 

@@ -9,7 +9,7 @@
 
 ## 풀이
 
-* MarshallingView로 XML 만들기
+### MarshallingView로 XML 만들기
 
 ```java
 package com.apress.springrecipes.court.web;
@@ -41,7 +41,7 @@ public class RestMemberController {
   }
 }
 ```
-엔드포인트 URL: host_name/[애플리케이셔명]/members
+엔드포인트 URL: host_name/[애플리케이셔명]/members.xml
 
 ```java 
 @Configuration
@@ -160,3 +160,66 @@ public class Members {
 </members>
 ```
 
+### @ResponseBody로 XML 만들기
+
+```java
+@Controller
+public class RestMemberController {
+  ...
+  @RequestMapping("/members")
+  @ResponseBody
+  public Members getRestMembers() {
+    Members members = new Members();
+    members.addMembers(memberService.findAll());
+    return members;
+  }
+}
+```
+
+### @PathVariable로 결과 거르기
+
+```java
+import org.springframework.web.bind.annotation.PathVariable;
+@Controller
+public class RestMemberController {
+  ...
+  @RequestMapping("/member/{memberid}")
+  @ResponseBody
+  public Member getMember(@PathVariable("memberid") long memberID) {
+    return memberService.find(memberID);
+  }
+}
+```
+
+```java
+@InitBinder
+public void initBinder(WebDataBinder binder) {
+  SimpleDateFormat dateFormat = new SimpleDateFormat("yyyy-MM-dd");
+  binder.registerCustomEditor(Date.class, new CustomDateEditor(dateFormat, false));
+}
+
+@RequestMapping("/reservations/{date}")
+public void getReservation(@PathVariable("date") Date resDate) { ... }
+```
+
+### @ResponseEntity로 클라이언트에게 알려주기
+```java
+package com.apress.springrecipes.court.web;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+...
+
+@Controller
+public class RestMemberController {
+...
+  @RequestMapping("/member/{memberid}")
+  @ResponseBody
+  public ResponseEntity<Member> getMember(@PathVariable("memberid") long memberID) {
+    Member member = memberService.find(memberID);
+    if (member != null) {
+      return new ResponseEntity<Member>(member, HttpStatus.OK);
+    }
+    return new ResponseEntity(HttpStatus.NOT_FOUND);
+  }
+}
+```

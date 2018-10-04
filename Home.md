@@ -51,5 +51,5 @@
 ## CHAPTER 4 스프링 REST
 * [[레시피 4-1] REST 서비스로 XML 발행하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/REST-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C-XML-%EB%B0%9C%ED%96%89%ED%95%98%EA%B8%B0)
 * [[레시피 4-2] REST 서비스로 JSON 발행하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/REST-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C-JSON-%EB%B0%9C%ED%96%89%ED%95%98%EA%B8%B0)
-* [레시피 4-3] 스프링으로 REST 서비스 액세스하기
-* [레시피 4-4] RSS/아톰 피드 발행하기
+* [[레시피 4-3] 스프링으로 REST 서비스 액세스하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-4-3%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%9C%BC%EB%A1%9C-REST-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%95%A1%EC%84%B8%EC%8A%A4%ED%95%98%EA%B8%B0)
+* [[레시피 4-4] RSS/아톰 피드 발행하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-4-4%5D-RSS:%EC%95%84%ED%86%B0-%ED%94%BC%EB%93%9C-%EB%B0%9C%ED%96%89%ED%95%98%EA%B8%B0)

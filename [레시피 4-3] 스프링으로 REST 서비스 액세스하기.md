@@ -8,9 +8,6 @@
 * 스프링 애플리케이션에서 REST 서비스를 호출하고 반환받는 페이로드를 사용하기 아주 간편해 졌습니다.
 
 ## 풀이
-* RestTemplate 클ㄹ
-
-
 ```java
     @GetMapping("/members")
     public Member member(){

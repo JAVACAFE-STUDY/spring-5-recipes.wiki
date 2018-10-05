@@ -88,4 +88,4 @@ public class AtomFeedView extends AbstractAtomFeedView {
 ```
 * `buildFeedMetadata()` 메서드는 피드 데이터가 담긴 Map 객체, 피드를 처리하는데 필요한 ROME의 Feed 객체, HTTP 요청을 다루어야할 때 필요한 HttpServletRequest을 받습니다.
 * `buildFeedEntries()` 메서드는 Map 객체에 접근해서 호출부가 할당한 feddcontent 객체를 꺼내옴
-* `Entity` 객체 List 기반으로 루프를 돌려 설정을 완료
+* `TournamentContent` 객체를 List가 포함된 `feedContent`객체를 순회하면서 각 요소마다 `Enty` 객체를 만들어 최상위 `Enty` 객체 List를 할당

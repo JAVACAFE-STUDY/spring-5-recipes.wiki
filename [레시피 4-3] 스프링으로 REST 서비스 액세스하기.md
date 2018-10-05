@@ -62,3 +62,109 @@
 ```
 * 리턴 타입을 인자로 넘긴 클래스타입으로 받을 수 있음 Member.class
 * 캡슐화 안전성 등등 해당 방법이 가장 좋다고 생각
+
+### RestTemplateBuilder 사용법
+
+```java
+@Component
+public class RestTemplateFactory {
+    @Autowired
+    private RestTemplateBuilder restTemplateBuilder;
+
+    @Bean
+    public RestTemplate restTemplate() {
+        return restTemplateBuilder
+                .additionalInterceptors(new CustomClientHttpRequestInterceptor())
+                .errorHandler(new CustomResponseErrorHandler())
+                .setConnectTimeout(3000)
+                .build();
+    }
+}
+```
+* additionalInterceptors: Http Request 에대한 로깅 처리
+* errorHandler : Http Request 에러 핸들링 처리
+* setConnectTimeout : Http connection Timeout 설정
+
+```java
+@Slf4j
+public class CustomClientHttpRequestInterceptor implements ClientHttpRequestInterceptor {
+    
+    @Override
+    public ClientHttpResponse intercept(HttpRequest request, byte[] body, ClientHttpRequestExecution execution) throws IOException {
+        logRequestDetails(request, body);
+        return execution.execute(request, body);
+    }
+
+    private void logRequestDetails(HttpRequest request, byte[] body) {
+        log.info("================");
+        log.info("Headers: {}", request.getHeaders()); 
+        log.info("Request Method: {}", request.getMethod());
+        log.info("Request URI: {}", request.getURI());
+        log.info("Request body: {}", new String(body, StandardCharsets.UTF_8));
+        log.info("================");
+    }
+}
+```
+```
+ Headers: {Accept=[application/json, application/json, application/*+json, application/*+json], Content-Type=[application/json;charset=UTF-8],
+ Request Method: POST
+ Request URI: http://localhost:8080/members
+ Request body: {"name":null,"email":null,"age":10,"address":null}
+```
+
+```java
+@Slf4j
+public class CustomResponseErrorHandler implements ResponseErrorHandler {
+
+    @Override
+    public boolean hasError(ClientHttpResponse response) throws IOException {
+        final HttpStatus statusCode = response.getStatusCode();
+        return !statusCode.is2xxSuccessful();
+    }
+
+    @Override
+    public void handleError(ClientHttpResponse response) throws IOException {
+        final String error = getErrorAsString(response);
+
+        log.error("================");
+        log.error("Headers: {}", response.getHeaders());
+        log.error("Response Status : {}", response.getRawStatusCode());
+        log.error("Request body: {}", error);
+        log.error("================");
+
+        throw new RestClientException(error);
+    }
+
+    private String getErrorAsString(ClientHttpResponse response) throws IOException {
+        final InputStream is = response.getBody();
+        final Reader reader = new InputStreamReader(is);
+        final BufferedReader bufferedReader = new BufferedReader(reader);
+        final String error = bufferedReader.readLine();
+
+        is.close();
+        reader.close();
+        bufferedReader.close();
+        return error;
+    }
+}
+```
+
+```
+Headers: {Content-Type=[application/json;charset=UTF-8], Transfer-Encoding=[chunked], Date=[Fri, 05 Oct 2018 16:44:21 GMT], Connection=[close]}
+Response Status : 400
+Request body: {
+  "timestamp": "2018-10-05T16:44:21.354+0000",
+  "status": 400,
+  "error": "Bad Request",
+  "errors": [
+    ..
+      "defaultMessage": "반드시 값이 존재하고 길이 혹은 크기가 0보다 커야 합니다.",
+      "objectName": "member",
+      "field": "name",
+    },
+    ...
+  ],
+  "message": "Validation failed for object='member'. Error count: 2",
+  "path": "/members"
+}
+```

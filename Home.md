@@ -62,9 +62,9 @@
 * [레시피 5-4] 웹소켓 
 * [레시피 5-5] 스프링 웹플럭스로 리액티브 애플리케이션 개발하기 
 * [레시피 5-6] 리액티브 컨트롤러로 폼 처리하기 
-* [레시피 5-7] 리액티브 REST 서비스로 JSON 발행/소비하기 
-* [레시피 5-8] 비동기 웹 클라이언트 
-* [레시피 5-9] 리액티브 핸들러 함수 작성하기
+* [[레시피 5-7] 리액티브 REST 서비스로 JSON 발행/소비하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-5_7-%EB%A6%AC%EC%95%A1%ED%8B%B0%EB%B8%8C-REST-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C-JSON-%EB%B0%9C%ED%96%89,%EC%86%8C%EB%B9%84%ED%95%98%EA%B8%B0)
+* [[레시피 5-8] 비동기 웹 클라이언트](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-5_8-%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%9B%B9-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8)
+* [[레시피 5-9] 리액티브 핸들러 함수 작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-5_9-%EB%A6%AC%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%95%B8%EB%93%A4%EB%9F%AC-%ED%95%A8%EC%88%98-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 
 ## CHAPTER 6 스프링 소셜 
 * [레시피 6-1] 스프링 소셜 구성하기 

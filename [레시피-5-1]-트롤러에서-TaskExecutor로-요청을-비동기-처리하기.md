@@ -12,12 +12,19 @@
 * 스프링 MVC 컨트롤의 핸들러 메서도는 여러 가지 반환형을 지원합니다 
 
 DeferredResult  -- 나중에 다른 스레드가 생산할 비동기 결과
+
 ListenableFuture<?> -- 나중에 다른 스레드가 생산할 비동기 결과 DeferredResult 대신 사용가능
+
 CompletableStage<?> -- 나중에 다른 스레드가 생산할 비동기 결과 DeferredResult 대신 사용가능
+
 CompletableFuture<?>
+
 Callable<?>         -- 나중에 결과를 생산할(또는 예외를 던질)작업
+
 ResponseBodyEmitter -- 여러 객체를 응답에 실어 클라이언트에 비동기로 전송할때 사용
+
 SseEmitter          -- 서버 전송 이벤트를 비동시로 작송할때 사용 
+
 StreamingResponseBody -- OutputStream을 비동기로 작성할때 사용 
 
 

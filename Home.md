@@ -37,7 +37,6 @@
 ## CHAPTER 3 스프링 MVC
 * [[레시피 3-1] 간단한 스프링 MVC 웹 애플리케이션 개발하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-3-1%5D-%EA%B0%84%EB%8B%A8%ED%95%9C-%EC%8A%A4%ED%94%84%EB%A7%81-MVC-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B8%B0)
 * [[레시피 3-2] @RequestMapping에서 요청 매핑하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-3-2%5D-@RequestMapping%EC%97%90%EC%84%9C-%EC%9A%94%EC%B2%AD-%EB%A7%A4%ED%95%91%ED%95%98%EA%B8%B0)
-
 * [[레시피 3-3] 핸들러 인터셉터로 요청 가로채기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-3-3%5D-%ED%95%B8%EB%93%A4%EB%9F%AC-%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0%EB%A1%9C-%EC%9A%94%EC%B2%AD-%EA%B0%80%EB%A1%9C%EC%B1%84%EA%B8%B0)
 * [[레시피 3-4] 유저 로케일 해석하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-3_4-%EC%9C%A0%EC%A0%80-%EB%A1%9C%EC%BC%80%EC%9D%BC-%ED%95%B4%EC%84%9D%ED%95%98%EA%B8%B0)
 * [[레시피 3-5] 로케일별 텍스트 메시지 외부화하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-3_5-%EB%A1%9C%EC%BC%80%EC%9D%BC%EB%B3%84-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%99%B8%EB%B6%80%ED%99%94%ED%95%98%EA%B8%B0)
@@ -56,9 +55,9 @@
 * [[레시피 4-4] RSS/아톰 피드 발행하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-4-4%5D-RSS:%EC%95%84%ED%86%B0-%ED%94%BC%EB%93%9C-%EB%B0%9C%ED%96%89%ED%95%98%EA%B8%B0)
 
 ## CHAPTER 5 스프링 MVC : 비동기 처리
-* [레시피 5-1] 트롤러에서 TaskExecutor로 요청을 비동기 처리하기 
-* [레시피 5-2] 응답 출력기 
-* [레시피 5-3] 비동기 인터셉터 
+* [[레시피 5-1] 트롤러에서 TaskExecutor로 요청을 비동기 처리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-5-1%5D-%ED%8A%B8%EB%A1%A4%EB%9F%AC%EC%97%90%EC%84%9C-TaskExecutor%EB%A1%9C-%EC%9A%94%EC%B2%AD%EC%9D%84-%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0)
+* [[레시피 5-2] 응답 출력기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-5-2%5D-%EC%9D%91%EB%8B%B5-%EC%B6%9C%EB%A0%A5%EA%B8%B0)
+* [[레시피 5-3] 비동기 인터셉터](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-5-3%5D-%EB%B9%84%EB%8F%99%EA%B8%B0-%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0) 
 * [레시피 5-4] 웹소켓 
 * [레시피 5-5] 스프링 웹플럭스로 리액티브 애플리케이션 개발하기 
 * [레시피 5-6] 리액티브 컨트롤러로 폼 처리하기 
@@ -67,10 +66,10 @@
 * [[레시피 5-9] 리액티브 핸들러 함수 작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-5_9-%EB%A6%AC%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%95%B8%EB%93%A4%EB%9F%AC-%ED%95%A8%EC%88%98-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 
 ## CHAPTER 6 스프링 소셜 
-* [레시피 6-1] 스프링 소셜 구성하기 
-* [레시피 6-2] 트위터 접속하기 
-* [레시피 6-3] 페이스북 접속하기 
-* [레시피 6-4] 서비스 공급자 접속 상태 보여주기 
-* [레시피 6-5] 트위터 API 활용하기 
-* [레시피 6-6] UsersConnectionRepository로 저장하기 
-* [레시피 6-7] 스프링 소셜과 스프링 시큐리티 연계하기
+* [[레시피 6-1] 스프링 소셜 구성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%86%8C%EC%85%9C-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
+* [[레시피 6-2] 트위터 접속하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%ED%8A%B8%EC%9C%84%ED%84%B0-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0)
+* [[레시피 6-3] 페이스북 접속하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%B6%81-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0)
+* [[레시피 6-4] 서비스 공급자 접속 상태 보여주기](6_4) 
+* [[레시피 6-5] 트위터 API 활용하기](6_5)
+* [[레시피 6-6] UsersConnectionRepository로 저장하기](6_6) 
+* [[레시피 6-7] 스프링 소셜과 스프링 시큐리티 연계하기](6_7)

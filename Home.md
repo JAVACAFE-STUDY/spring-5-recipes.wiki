@@ -66,9 +66,9 @@
 * [[레시피 5-9] 리액티브 핸들러 함수 작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-5_9-%EB%A6%AC%EC%95%A1%ED%8B%B0%EB%B8%8C-%ED%95%B8%EB%93%A4%EB%9F%AC-%ED%95%A8%EC%88%98-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 
 ## CHAPTER 6 스프링 소셜 
-* [레시피 6-1] 스프링 소셜 구성하기 
-* [레시피 6-2] 트위터 접속하기 
-* [레시피 6-3] 페이스북 접속하기 
+* [[레시피 6-1] 스프링 소셜 구성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%86%8C%EC%85%9C-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
+* [[레시피 6-2] 트위터 접속하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%ED%8A%B8%EC%9C%84%ED%84%B0-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0)
+* [[레시피 6-3] 페이스북 접속하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%ED%8E%98%EC%9D%B4%EC%8A%A4%EB%B6%81-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0)
 * [[레시피 6-4] 서비스 공급자 접속 상태 보여주기](6_4) 
 * [[레시피 6-5] 트위터 API 활용하기](6_5)
 * [[레시피 6-6] UsersConnectionRepository로 저장하기](6_6) 

@@ -89,5 +89,5 @@
 * [레시피 8-2] 스프링 모바일을 이용해 기기 감지하기
 * [레시피 8-3] 사이트 기본 설정
 * [[레시피 8-4] 기기 정보에 따라 뷰 렌더링하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-8-4%5D-%EA%B8%B0%EA%B8%B0-%EC%A0%95%EB%B3%B4%EC%97%90-%EB%94%B0%EB%9D%BC-%EB%B7%B0-%EB%A0%8C%EB%8D%94%EB%A7%81%ED%95%98%EA%B8%B0)
-* [[레시피 8-5] 사이트 스위칭 구현하기]
+* [[레시피 8-5] 사이트 스위칭 구현하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-8-5%5D-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%8A%A4%EC%9C%84%EC%B9%AD-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0%5D)
 

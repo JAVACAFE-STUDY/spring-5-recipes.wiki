@@ -80,7 +80,7 @@
 * [[레시피 7-3] 유저 인증하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-7-3%5D-%EC%9C%A0%EC%A0%80-%EC%9D%B8%EC%A6%9D%ED%95%98%EA%B8%B0)
 * [[레시피 7-4] 접근 통제 결정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-7-4%5D-%EC%A0%91%EA%B7%BC-%ED%86%B5%EC%A0%9C-%EA%B2%B0%EC%A0%95%ED%95%98%EA%B8%B0)
 * [레시피 7-5] 메서드 호출 보안하기
-* [레시피 7-6] 뷰에서 보안 처리하기
+* [[레시피 7-6]뷰에서 보안 처리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B레시피-7-6%5D-뷰에서-보안-처리하기)
 * [레시피 7-7] 도메인 객체 보안 처리하기
 * [레시피 7-8] 웹플럭스 애플리케이션에 보안 기능 추가하기
 

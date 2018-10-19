@@ -82,7 +82,7 @@
 * [[레시피 7-5] 메서드 호출 보안하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B레시피-7-5%5D-메서드-호출-보안하기)
 * [[레시피 7-6]뷰에서 보안 처리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B레시피-7-6%5D-뷰에서-보안-처리하기)
 * [[레시피 7-7] 도메인 객체 보안 처리하기](7_7)
-* ][레시피 7-8] 웹플럭스 애플리케이션에 보안 기능 추가하기](7_8)
+* [[레시피 7-8] 웹플럭스 애플리케이션에 보안 기능 추가하기](7_8)
 
 ## CHAPTER 8 스프링 모바일
 * [[레시피 8-1] 스프링 모바일 없이 기기 감지하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%97%86%EC%9D%B4-%EA%B8%B0%EA%B8%B0-%EA%B0%90%EC%A7%80%ED%95%98%EA%B8%B0)

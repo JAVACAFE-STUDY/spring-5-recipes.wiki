@@ -92,7 +92,7 @@
 * [[레시피 8-5] 사이트 스위칭 구현하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-8-5%5D-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EC%8A%A4%EC%9C%84%EC%B9%AD-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0%5D)
 
 ## CHAPTER 9 데이터 엑세스
-* [레시피 9-0]
+* [[레시피 9-0]](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-0%5D)
 * [레시피 9-1] JDBC 템플릿으로 DB 수정하기
 * [레시피 9-2] JDBC 템플릿으로 DB 조회하기
 * [레시피 9-3] JDBC 템플릿을 간단하게 생성하기

@@ -75,8 +75,8 @@
 * [[레시피 6-7] 스프링 소셜과 스프링 시큐리티 연계하기](6_7)
 
 ## CHAPTER 7 스프링 시큐리티
-* [레시피 7-1] URL 접근 보안하기
-* [레시피 7-2] 웹 애플리케이션 로그인하기
+* [[레시피 7-1] URL 접근 보안하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-7_1-URL-%EC%A0%91%EA%B7%BC-%EB%B3%B4%EC%95%88%ED%95%98%EA%B8%B0)
+* [[레시피 7-2] 웹 애플리케이션 로그인하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-7_2-%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%95%98%EA%B8%B0)
 * [[레시피 7-3] 유저 인증하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-7-3%5D-%EC%9C%A0%EC%A0%80-%EC%9D%B8%EC%A6%9D%ED%95%98%EA%B8%B0)
 * [[레시피 7-4] 접근 통제 결정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-7-4%5D-%EC%A0%91%EA%B7%BC-%ED%86%B5%EC%A0%9C-%EA%B2%B0%EC%A0%95%ED%95%98%EA%B8%B0)
 * [[레시피 7-5] 메서드 호출 보안하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B레시피-7-5%5D-메서드-호출-보안하기)

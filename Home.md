@@ -93,16 +93,18 @@
 
 ## CHAPTER 9 데이터 엑세스
 * [[레시피 9-0]](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-0%5D)
-* [레시피 9-1] JDBC 템플릿으로 DB 수정하기
-* [레시피 9-2] JDBC 템플릿으로 DB 조회하기
+* [[레시피 9 1] JDBC 템플릿으로 DB 수정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-1%5D-JDBC-%ED%85%9C%ED%94%8C%EB%A6%BF%EC%9C%BC%EB%A1%9C-DB-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
+* [[레시피 9 2] JDBC 템플릿으로 DB 조회하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-2%5D-JDBC-%ED%85%9C%ED%94%8C%EB%A6%BF%EC%9C%BC%EB%A1%9C-DB-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 * [레시피 9-3] JDBC 템플릿을 간단하게 생성하기
 * [레시피 9-4] JDBC 템플릿에서 기명 매개변수 사용하기
-* [레시피 9-5] 스프링 JDBC 프레임워크 예외 처라히기
-* [레시피 9-6] ORM 프레임 워크 활용하기
+* [[레시피 9-5] 스프링 JDBC 프레임워크 예외 처라히기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-JDBC-%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC-%EC%98%88%EC%99%B8-%EC%B2%98%EB%9D%BC%ED%9E%88%EA%B8%B0)
+* [[레시피 9-6] ORM 프레임 워크 활용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/ORM-%ED%94%84%EB%A0%88%EC%9E%84-%EC%9B%8C%ED%81%AC-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
 * [[레시피 9-7] 스프링에서 ORM 리소스 팩토리 구성하기](9_7)
 * [[레시피 9-8] 하이버네이트 컨텍스트 세션으로 객체 저장하](9_8)
 * [레시피 9-9] JPA 컨텍스트를 주입하여 객체 저장하기
 * [레시피 9-10] 스프링 데이터 JPA로 JPA 코드 단소화하기
+* [[레시피 9-9] JPA 컨텍스트를 주입하여 객체 저장하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-9%5D-JPA-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EC%A3%BC%EC%9E%85%ED%95%98%EC%97%AC-%EA%B0%9D%EC%B2%B4-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0)
+* [[레시피 9-10] 스프링 데이터 JPA로 JPA 코드 단소화하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-10%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EB%8D%B0%EC%9D%B4%ED%84%B0-JPA%EB%A1%9C-JPA-%EC%BD%94%EB%93%9C-%EB%8B%A8%EC%86%8C%ED%99%94%ED%95%98%EA%B8%B0)
 
 
 ## CHAPTER 10 스프랭 트랜잭션 관리

@@ -102,4 +102,4 @@
 * [[레시피 9-7] 스프링에서 ORM 리소스 팩토리 구성하기](9_7)
 * [[레시피 9-8] 하이버네이트 컨텍스트 세션으로 객체 저장하](9_8)
 * [[레시피 9-9] JPA 컨텍스트를 주입하여 객체 저장하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-9%5D-JPA-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8%EB%A5%BC-%EC%A3%BC%EC%9E%85%ED%95%98%EC%97%AC-%EA%B0%9D%EC%B2%B4-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0)
-* [레시피 9-10] 스프링 데이터 JPA로 JPA 코드 단소화하기]
+* [레시피 9-10] 스프링 데이터 JPA로 JPA 코드 단소화하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-10%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EB%8D%B0%EC%9D%B4%ED%84%B0-JPA%EB%A1%9C-JPA-%EC%BD%94%EB%93%9C-%EB%8B%A8%EC%86%8C%ED%99%94%ED%95%98%EA%B8%B0)

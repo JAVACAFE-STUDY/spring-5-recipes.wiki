@@ -121,9 +121,9 @@
 
 
 ## CHAPTER 11 스프링 배치
-* [레시피 11-1] 스프링 배치 기초 공사하기 
-* [레시피 11-2] 데이터 읽기/쓰기
-* [레시피 11-3] 커스텀 ItemWriter/ItemReader작성하기
+* [[레시피 11-1] 스프링 배치 기초 공사하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-11-1%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EB%B0%B0%EC%B9%98-%EA%B8%B0%EC%B4%88-%EA%B3%B5%EC%82%AC%ED%95%98%EA%B8%B0)
+* [[레시피 11-2] 데이터 읽기/쓰기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-11-2%5D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%BD%EA%B8%B0:%EC%93%B0%EA%B8%B0)
+* [[레시피 11-3] 커스텀 ItemWriter/ItemReader작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-11-3%5D-%EC%BB%A4%EC%8A%A4%ED%85%80-ItemWriter:ItemReader%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 * [레시피 11-4] 출력하기 전에 입력 데이터 처라히기
 * [레시피 11-5] 트랜잭션 걸고 편하게 삽시다
 * [레시피 11-6] 재시도

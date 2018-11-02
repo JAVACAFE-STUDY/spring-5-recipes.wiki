@@ -109,7 +109,7 @@
 
 ## CHAPTER 10 스프랭 트랜잭션 관리
 * [[레시피 10-1] 트랜잭션 관리의 중요성](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-1%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)
-* [레시피 10-2] 트랜잭션 관리자 구현체 선정하기
+* [[레시피 10-2] 트랜잭션 관리자 구현체 선정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-2%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC%EC%9E%90-%EA%B5%AC%ED%98%84%EC%B2%B4-%EC%84%A0%EC%A0%95%ED%95%98%EA%B8%B0)
 * [레시피 10-3] 트랜잭션 괸리자 API를 이용해서 프로그램 방식으로 트랜잭션 관리하기
 * [레시피 10-4] 트랜잭션 템플릿을 이용해 프로그램 방식으로 트랜잭션 관리하기
 * [레시피 10-5] @Transcational을 붙여 선언적으로 트랜잭션 관리하기

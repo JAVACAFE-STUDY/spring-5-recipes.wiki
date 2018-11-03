@@ -107,7 +107,7 @@
 * [[레시피 9-10] 스프링 데이터 JPA로 JPA 코드 단소화하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-10%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EB%8D%B0%EC%9D%B4%ED%84%B0-JPA%EB%A1%9C-JPA-%EC%BD%94%EB%93%9C-%EB%8B%A8%EC%86%8C%ED%99%94%ED%95%98%EA%B8%B0)
 
 
-## CHAPTER 10 스프랭 트랜잭션 관리
+## CHAPTER 10 스프링 트랜잭션 관리
 * [[레시피 10-1] 트랜잭션 관리의 중요성](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-1%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC%EC%9D%98-%EC%A4%91%EC%9A%94%EC%84%B1)
 * [[레시피 10-2] 트랜잭션 관리자 구현체 선정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-2%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC%EC%9E%90-%EA%B5%AC%ED%98%84%EC%B2%B4-%EC%84%A0%EC%A0%95%ED%95%98%EA%B8%B0)
 * [[레시피 10-3] 트랜잭션 괸리자 API를 이용해서 프로그램 방식으로 트랜잭션 관리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-3%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%B8%EB%A6%AC%EC%9E%90-API%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%B0%A9%EC%8B%9D%EC%9C%BC%EB%A1%9C-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)

@@ -107,7 +107,7 @@
 * [[레시피 9-10] 스프링 데이터 JPA로 JPA 코드 단소화하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-10%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EB%8D%B0%EC%9D%B4%ED%84%B0-JPA%EB%A1%9C-JPA-%EC%BD%94%EB%93%9C-%EB%8B%A8%EC%86%8C%ED%99%94%ED%95%98%EA%B8%B0)
 
 
-## CHAPTER 10 스프랭 트랜잭션 관리
+## CHAPTER 10 스프링 트랜잭션 관리
 * [레시피 10-1] 트랜잭션 관리의 중요성
 * [레시피 10-2] 트랜잭션 관리자 구현체 선정하기
 * [레시피 10-3] 트랜잭션 괸리자 API를 이용해서 프로그램 방식으로 트랜잭션 관리하기

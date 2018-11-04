@@ -158,5 +158,5 @@
 * [레시피 14-3] JMS 트랜잰션 관리하기
 * [레시피 14-4] 스프링에서 메시지 주도 POJO 생성하기
 * [레시피 14-5] JMS 컨넥션 캐싱/폴링하기
-* [레시피 14-6] 스프링에서 AMQP 메시지 주고 받기
+* [[레시피 14-6] 스프링에서 AMQP 메시지 주고 받기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-14-6%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-AMQP-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%A3%BC%EA%B3%A0-%EB%B0%9B%EA%B8%B0)
 * [레시피 14-7] 스플링에서 카프카로 메시지 주고 받기

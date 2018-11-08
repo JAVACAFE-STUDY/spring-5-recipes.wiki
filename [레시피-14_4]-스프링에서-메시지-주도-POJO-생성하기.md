@@ -96,20 +96,22 @@ return listenerContainerFactory; }
 ```
 
 * JMS 메시지 변환하기 
-``java
+```java
 package com.apress.springrecipes.post;
 import javax.jms.JMSException; import javax.jms.MapMessage; import javax.jms.Message; import javax.jms.Session;
 import org.springframework.jms.support.converter.MessageConversionException; import org.springframework.jms.support.converter.MessageConverter;
 public class MailMessageConverter implements MessageConverter {
-public Object fromMessage(Message message) throws JMSException, MessageConversionException {
-MapMessage mapMessage = (MapMessage) message;
-Mail mail = new Mail(); mail.setMailId(mapMessage.getString("mailId")); mail.setCountry(mapMessage.getString("country")); mail.setWeight(mapMessage.getDouble("weight"));
-return mail; }
+   public Object fromMessage(Message message) throws JMSException, MessageConversionException {
+     MapMessage mapMessage = (MapMessage) message;
+     Mail mail = new Mail(); mail.setMailId(mapMessage.getString("mailId")); 
+     mail.setCountry(mapMessage.getString("country")); mail.setWeight(mapMessage.getDouble("weight"));
+     return mail; 
+    }
 public Message toMessage(Object object, Session session) throws JMSException, MessageConversionException {
 ...
 } }
 
-``
+```
 * POJO 메서드를 호출하기 전에 메시지 변환기가 메시지를 객체로 변환하려면 리스너 컨테이너 팩토리에 메시지 변환기를 적용해야 합니다 
 
 ```java

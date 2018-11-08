@@ -112,7 +112,7 @@
 * [[레시피 10-2] 트랜잭션 관리자 구현체 선정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-2%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC%EC%9E%90-%EA%B5%AC%ED%98%84%EC%B2%B4-%EC%84%A0%EC%A0%95%ED%95%98%EA%B8%B0)
 * [[레시피 10-3] 트랜잭션 괸리자 API를 이용해서 프로그램 방식으로 트랜잭션 관리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-3%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%B8%EB%A6%AC%EC%9E%90-API%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%B0%A9%EC%8B%9D%EC%9C%BC%EB%A1%9C-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 * [[레시피 10-4] 트랜잭션 템플릿을 이용해 프로그램 방식으로 트랜잭션 관리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-4%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%ED%85%9C%ED%94%8C%EB%A6%BF%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%B4-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%B0%A9%EC%8B%9D%EC%9C%BC%EB%A1%9C-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
-* [레시피 10-5] @Transcational을 붙여 선언적으로 트랜잭션 관리하기
+* [[레시피 10-5] @Transcational을 붙여 선언적으로 트랜잭션 관리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B1%B8%EA%B3%A0-%ED%8E%B8%ED%95%98%EA%B2%8C-%EC%82%BD%EC%8B%9C%EB%8B%A4)
 * [레시피 10-6] 트랜잭션 전달 속성 설정하기 
 * [레시피 10-7] 트랜잭션 격리 속성 설정하기
 * [레시피 10-8] 트랜잭션 롤백 속성 설정하기

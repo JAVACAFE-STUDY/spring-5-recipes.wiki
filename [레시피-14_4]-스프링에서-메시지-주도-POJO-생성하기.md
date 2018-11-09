@@ -1,5 +1,5 @@
 ## 과제 
-* JMS 생성하기
+* JMS receive()메서드 동기식을 비동기식으로 구현   
 
 ## 해결책
 * 스프링에서 EJB명세에 기반한 MDB와 동일한 방식으로 IOC컨테이너에 빈을 선언해서 JMS 메시지를 리스닝할 수 있습니다. POJO에 메시지 리스닝 기능이 
@@ -13,44 +13,66 @@
 ```java
 
 package com.apress.springrecipes.post;
-import javax.jms.JMSException; import javax.jms.MapMessage; import javax.jms.Message;
+
+import javax.jms.JMSException;
+import javax.jms.MapMessage;
+import javax.jms.Message;
 import javax.jms.MessageListener;
-import org.springframework.jms.support.JmsUtils; public class MailListener implements MessageListener {
-public void onMessage(Message message) { MapMessage mapMessage = (MapMessage) message; try {
-Mail mail = new Mail(); mail.setMailId(mapMessage.getString("mailId")); mail.setCountry(mapMessage.getString("country")); mail.setWeight(mapMessage.getDouble("weight")); displayMail(mail);
-} catch (JMSException e) {
-throw JmsUtils.convertJmsAccessException(e);
-} }
-private void displayMail(Mail mail) {
-System.out.println("Mail #" + mail.getMailId() + " received");
-} }
+import org.springframework.jms.support.JmsUtils;
 
+public class MailListener implements MessageListener {
+	public void onMessage(Message message) {
+		MapMessage mapMessage = (MapMessage) message;
+		try {
+			Mail mail = new Mail();
+			mail.setMailId(mapMessage.getString("mailId"));
+			mail.setCountry(mapMessage.getString("country"));
+			mail.setWeight(mapMessage.getDouble("weight"));
+			displayMail(mail);
+		} catch (JMSException e) {
+			throw JmsUtils.convertJmsAccessException(e);
+		}
+	}
 
-```
-
-```java
-@Configuration
-public class BackOfficeConfiguration { @Bean
-public ConnectionFactory connectionFactory() { ... }
-@Bean
-public MailListener mailListener() {
-return new MailListener(); }
-@Bean
-public Object container() {
-SimpleMessageListenerContainer smlc = new SimpleMessageListenerContainer(); smlc.setConnectionFactory(connectionFactory()); smlc.setDestinationName("mail.queue"); smlc.setMessageListener(mailListener());
-return smlc; }
+	private void displayMail(Mail mail) {
+		System.out.println("Mail #" + mail.getMailId() + " received");
+	}
 }
 
 ```
 
 ```java
+@Configuration
+public class BackOfficeConfiguration {
+	@Bean
+public ConnectionFactory connectionFactory() { ... }
 
+	@Bean
+	public MailListener mailListener() {
+		return new MailListener();
+	}
+
+	@Bean
+	public Object container() {
+		SimpleMessageListenerContainer smlc = new SimpleMessageListenerContainer();
+		smlc.setConnectionFactory(connectionFactory());
+		smlc.setDestinationName("mail.queue");
+		smlc.setMessageListener(mailListener());
+		return smlc;
+	}
+}
+
+```
+
+```java
 package com.apress.springrecipes.post;
+
 import org.springframework.context.support.GenericXmlApplicationContext;
+
 public class BackOfficeMain {
- public static void main(String[] args) {
-       new AnnotationConfigApplicationContext(BackOfficeConfiguration.class);
- } 
+	public static void main(String[] args) {
+		new AnnotationConfigApplicationContext(BackOfficeConfiguration.class);
+	}
 }
 ```
 
@@ -69,28 +91,37 @@ import org.springframework.jms.annotation.JmsListener; import java.util.Map;
 ```
 
 ```java
-
 package com.apress.springrecipes.post.config;
+
 import com.apress.springrecipes.post.MailListener;
 import org.apache.activemq.ActiveMQConnectionFactory;
 import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Configuration; import org.springframework.jms.annotation.EnableJms;
-import org.springframework.jms.config.SimpleJmsListenerContainerFactory; import org.springframework.jms.listener.SimpleMessageListenerContainer; import org.springframework.jms.listener.adapter.MessageListenerAdapter;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.jms.annotation.EnableJms;
+import org.springframework.jms.config.SimpleJmsListenerContainerFactory;
+import org.springframework.jms.listener.SimpleMessageListenerContainer;
+import org.springframework.jms.listener.adapter.MessageListenerAdapter;
 import javax.jms.ConnectionFactory;
+
 @Configuration
 @EnableJms
 public class BackOfficeConfiguration {
-@Bean
-public ConnectionFactory connectionFactory() {
-return new ActiveMQConnectionFactory("tcp://localhost:61616"); }
-@Bean
-public MailListener mailListener() {
-return new MailListener(); }
-@Bean
-public SimpleJmsListenerContainerFactory jmsListenerContainerFactory() {
-SimpleJmsListenerContainerFactory listenerContainerFactory = new SimpleJmsListenerContainerFactory();
-        listenerContainerFactory.setConnectionFactory(connectionFactory());
-return listenerContainerFactory; }
+	@Bean
+	public ConnectionFactory connectionFactory() {
+		return new ActiveMQConnectionFactory("tcp://localhost:61616");
+	}
+
+	@Bean
+	public MailListener mailListener() {
+		return new MailListener();
+	}
+
+	@Bean
+	public SimpleJmsListenerContainerFactory jmsListenerContainerFactory() {
+		SimpleJmsListenerContainerFactory listenerContainerFactory = new SimpleJmsListenerContainerFactory();
+		listenerContainerFactory.setConnectionFactory(connectionFactory());
+		return listenerContainerFactory;
+	}
 }
 
 ```
@@ -98,24 +129,36 @@ return listenerContainerFactory; }
 * JMS 메시지 변환하기 
 ```java
 package com.apress.springrecipes.post;
-import javax.jms.JMSException; import javax.jms.MapMessage; import javax.jms.Message; import javax.jms.Session;
-import org.springframework.jms.support.converter.MessageConversionException; import org.springframework.jms.support.converter.MessageConverter;
+
+import javax.jms.JMSException;
+import javax.jms.MapMessage;
+import javax.jms.Message;
+import javax.jms.Session;
+import org.springframework.jms.support.converter.MessageConversionException;
+import org.springframework.jms.support.converter.MessageConverter;
+
 public class MailMessageConverter implements MessageConverter {
-   public Object fromMessage(Message message) throws JMSException, MessageConversionException {
-     MapMessage mapMessage = (MapMessage) message;
-     Mail mail = new Mail(); mail.setMailId(mapMessage.getString("mailId")); 
-     mail.setCountry(mapMessage.getString("country")); mail.setWeight(mapMessage.getDouble("weight"));
-     return mail; 
-    }
+	public Object fromMessage(Message message) throws JMSException, MessageConversionException {
+		MapMessage mapMessage = (MapMessage) message;
+		Mail mail = new Mail();
+		mail.setMailId(mapMessage.getString("mailId"));
+		mail.setCountry(mapMessage.getString("country"));
+		mail.setWeight(mapMessage.getDouble("weight"));
+		return mail;
+	}
+
 public Message toMessage(Object object, Session session) throws JMSException, MessageConversionException {
 ...
-} }
+}
+}
+
 
 ```
 * POJO 메서드를 호출하기 전에 메시지 변환기가 메시지를 객체로 변환하려면 리스너 컨테이너 팩토리에 메시지 변환기를 적용해야 합니다 
 
 ```java
 package com.apress.springrecipes.post.config;
+
 import com.apress.springrecipes.post.MailListener;
 import com.apress.springrecipes.post.MailMessageConverter;
 import org.apache.activemq.ActiveMQConnectionFactory;
@@ -124,24 +167,34 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.jms.annotation.EnableJms;
 import org.springframework.jms.config.SimpleJmsListenerContainerFactory;
 import javax.jms.ConnectionFactory;
+
 @Configuration
 @EnableJms
 public class BackOfficeConfiguration {
 
-@Bean
-public ConnectionFactory connectionFactory() {
-return new ActiveMQConnectionFactory("tcp://localhost:61616"); }
-@Bean
-public MailListener mailListener() {
-return new MailListener(); }
-@Bean
-public MailMessageConverter mailMessageConverter() {
-return new MailMessageConverter(); }
-@Bean
-public SimpleJmsListenerContainerFactory jmsListenerContainerFactory() {
-SimpleJmsListenerContainerFactory listenerContainerFactory = new SimpleJmsListenerContainerFactory();
-listenerContainerFactory.setConnectionFactory(connectionFactory()); listenerContainerFactory.setMessageConverter(mailMessageConverter()); return listenerContainerFactory;
-} }
+	@Bean
+	public ConnectionFactory connectionFactory() {
+		return new ActiveMQConnectionFactory("tcp://localhost:61616");
+	}
+
+	@Bean
+	public MailListener mailListener() {
+		return new MailListener();
+	}
+
+	@Bean
+	public MailMessageConverter mailMessageConverter() {
+		return new MailMessageConverter();
+	}
+
+	@Bean
+	public SimpleJmsListenerContainerFactory jmsListenerContainerFactory() {
+		SimpleJmsListenerContainerFactory listenerContainerFactory = new SimpleJmsListenerContainerFactory();
+		listenerContainerFactory.setConnectionFactory(connectionFactory());
+		listenerContainerFactory.setMessageConverter(mailMessageConverter());
+		return listenerContainerFactory;
+	}
+}
 
 ```
 

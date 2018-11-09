@@ -78,11 +78,21 @@ public class BackOfficeMain {
 
 ## POJO 형태의 JMS 메세지 리스닝하기 
 
+## 지원타입 
+
+* Raw JMS message type: For TextMessage, MapMessage, BytesMessage, and ObjectMessage
+* String: For TextMessage only
+* Map: For MapMessage only
+* byte[]: For BytesMessage only
+* Serializable: For ObjectMessage only
+
+
 ```java
 package com.apress.springrecipes.post;
 import org.springframework.jms.annotation.JmsListener; import java.util.Map;
    public class MailListener {
-       @JmsListener(destination = "mail.queue") public void displayMail(Map map) {
+       ## @JmsListener(destination = "mail.queue") //리스닝시 필요 
+       public void displayMail(Map map) {
        Mail mail = new Mail();
        mail.setMailId((String) map.get("mailId")); mail.setCountry((String) map.get("country")); 
        mail.setWeight((Double) map.get("weight")); System.out.println("Mail #" + mail.getMailId() + "received");
@@ -211,6 +221,7 @@ import org.springframework.jms.annotation.JmsListener; public class MailListener
 ```
 
 * JMS 트랜잭션 관리하기 
+  SimpleMessageListenerContainer 트랙잭션을 지원하지 않음 DefaultMessageListenerContainer 사용 
 
 ```java
 @Bean
@@ -218,7 +229,7 @@ public DefaultJmsListenerContainerFactory jmsListenerContainerFactory() {
   DefaultJmsListenerContainerFactory listenerContainerFactory = new DefaultJmsListenerContainerFactory();
    listenerContainerFactory.setConnectionFactory(cachingConnectionFactory()); 
    listenerContainerFactory.setMessageConverter(mailMessageConverter()); 
-   listenerContainerFactory.setSessionTransacted(true);
+   listenerContainerFactory.### > setSessionTransacted(true); // 설정필요 
   return listenerContainerFactory;
 }
 

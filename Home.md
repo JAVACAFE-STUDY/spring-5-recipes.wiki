@@ -140,9 +140,9 @@
 * [레시피 13-1] 스프링 빈을 JVMX MBean으로 등록하기
 * [레시피 13-2] JMX 알림 주고 받기
 * [레시피 13-3] 스프링에서 원격 JMX MBean 엑세스하기
-* [레시피 13-4] 스프링에서 이메일 보내기
-* [레시피 13-5] 스프링 쿼츠로 작업 스케줄링하기
-* [레시피 13-6] 스프링에서 작업 스케줄링하기
+* [[레시피 13-4] 스프링에서 이메일 보내기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-4%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EB%B3%B4%EB%82%B4%EA%B8%B0)
+* [[레시피 13-5] 스프링 쿼츠로 작업 스케줄링하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-5%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%BF%BC%EC%B8%A0%EB%A1%9C-%EC%9E%91%EC%97%85-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81%ED%95%98%EA%B8%B0)
+* [[레시피 13-6] 스프링에서 작업 스케줄링하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-6%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-%EC%9E%91%EC%97%85-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81%ED%95%98%EA%B8%B0)
 * [레시피 13-7] RMI로 서비스 표출/호출하기
 * [레시피 13-8] HTTP로 서비스 표출/호출하기
 * [레시피 13-9] JAX-WS로 SOAP 웹서비스 표출/호출하기

@@ -25,7 +25,7 @@
 * POJO를 이용한 웹 서비스 구축이 가능 
 * WS-Security, WS-Addressing 등 WS-* 관련 기반 기술을 지원
 
-#JAXB
+# JAXB
 * JAXB(Java Architecture for XML Binding)는 자바 클래스를 XML로 표현하는 자바 API. 웹 서비스에서는 데이터 바인딩 역할을 수행함.
 * JAXB는 주로 두가지 기능이 있음. 자바 객체를 XML로 직렬화하는(Marshalling) 곳과 반대로 XML에서 자바 객체로 역직렬화(Unmarshalling) 것임.
 * 데이터 바인딩을 위한 오픈 소스 프레임워크로는 JiBX가 많이 사용 됨
@@ -45,3 +45,145 @@ JAX-WS 2.0의 전신은 JAX-RPC 1.1(XML 기반 웹 서비스용 자바 API) 임.
 * 클라이언트에서 표시할 날씨 서비스는 애너테이션을 붙여 표시하고 WeatherServiceImpl 클래스에는 @WebService, @WebMethod를 붙임. 
 * Main 클래스에는 @WebService를 표출되는 서비스 메서드에는 @WebMethod를 각각 적용함. 
 
+```java
+package com.apress.springrecipes.weather;
+
+import java.util.ArrayList;
+import java.util.Date;
+import java.util.List;
+
+import javax.jws.WebMethod;
+import javax.jws.WebService;
+
+import org.springframework.stereotype.Component;
+
+// @WebService에서 endpointInterface, serviceName 같은 속성값을 꼭 지정할 필요는 없지만 SOAP 규약의 가독성은 좋아짐.
+// @WebMethod의 operationName도 필수 속성은 아니지만 향후 자바 코드를 리펙토링하더라도 SOAP 엔드포인트를 사용하는 클라이언트를 보호하는 효과가 있어 이렇게 하는 편이 좋음.
+@Component
+@WebService(serviceName="weather", endpointInterface = "com.apress.springrecipes.weather.WeatherService")
+public class WeatherServiceImpl implements WeatherService {
+
+    @WebMethod(operationName = "getTemperatures")
+    public List<TemperatureInfo> getTemperatures(String city, List<Date> dates) {
+        List<TemperatureInfo> temperatures = new ArrayList<>();
+        for (Date date : dates) {
+            temperatures.add(new TemperatureInfo(city, date, 5.0, 10.0, 8.0));
+        }
+        return temperatures;
+    }
+}
+```
+
+
+* 스프링이 @WebService 빈을 감지하려면 자바 구성 클래스에 SimpleHttpServerJaxWsServiceExporter 빈을 선언해야 함.
+```java
+@Bean
+public SimpleHttpServerJaxWsServiceExporter jaxWsService() {
+    SimpleHttpServerJaxWsServiceExporter simpleJaxWs = new SimpleHttpServerJaxWsServiceExporter();
+    simpleJaxWs.setPort(8888);
+    simpleJaxWs.setBasePath("/jaxws/");
+    return simpleJaxWs;
+}
+// SimpleHttpServerJaxWsServiceExporter 객체의 setPort(), setBasePath() 메서드를 이용해 포트와 기본 경로를 각각 8888번과 /jaxws/로 설정함. 이것이 바로 애플리케이션의 JAX-WS 서비스 엔드포인트로, @WebService 빈은 모두 이 주소(즉, JDK 기반의 단독형 서버) 밑으로 집결됨.
+// 예를들어 weather라는 @WebService 빈의 액세스 경로는 http://localhost:8888/jaxws/weather 임.
+// 브라우저에서 http://localhost:8888/jaxws/weather?wsdl 에 접속하면 SOAP WSDL 규약이 생성되어 반환됨.
+// SOAP WSDL은 클라이언트가 서비스에 액세스하는 데 사용하는 규약. 생성된 WSDL을 보면 날씨 서비스 메서드를 아주 기본적으로 서술하고 있지만 프로그래밍 // 언어에 구애받지 않고 작동한다는 사실이 중요함. 이러한 중립성이 SOAP의 존재 가치 
+```
+
+
+# CXF를 이용해 웹 서비스 표출하기
+* JAX-WS 서비스 익스포터 및 JDK JAX-WS 지원 기능을 이용하면 간단히 단독형 SOAP 엔드포인트를 익스포트 할 수 있지만 실제로 많은 자바 애플리케이션이 톰캣 같은 전용 런타임에서 작동되므로 사실 실효성은 떨어짐. 
+* 톰캣 자체는 JAX-WS를 지원하지 않으므로 애플리케이션에 장착할 JAX-WS 런타임이 필요함.
+* 가장 널리 쓰이는 런타임은 아파치 CXF
+* CXF는 확실하게 검증된 빈틈없는 라이브러리임. 
+* REST형 엔드포인트 API로 JAX-RS 같은 주요 표준을 효과적으로 지원
+* 먼저 서블릿 3.1규격 서버(예: 아파치 톰캣 8.5)에서 애플리케이션을 시동하는 Initializer클래스를 봄. 
+
+```java
+public class Initializer implements WebApplicationInitializer {
+   @Override
+   public void onStartup(ServletContext container) throws ServletException {
+     XmlWebApplicationContext context = new XmlWebApplicationContext();
+     context.setConfigLocation("/WEB-INF/appContext.xml"); 
+     
+     container.addListener(new ContextLoaderListener(context));
+     ServletRegistration.Dynamic cxf = container.addServlet("cxf", new CXFServlet());
+     cxf.setLoadOnStartup(1);
+     cxf.addMapping("/*");
+   }
+}
+// Initializer 클래스는 스프링 MVC 애플리케이션과 생김새가 비슷함. 서비스를 표출하려면 해야 할 번거로운 일들을 CXFServlet에 맡기는 게 유일한 차이점임. 
+```
+
+```java
+@Configuration
+@ImportResource("classpath:META-INF/cxf/cxf.xml")
+public class WeatherConfig {
+
+    @Bean
+    public WeatherService weatherService() {
+         return new WeatherServiceImpl();
+    }
+    
+    @Bean(initMethod = "publish")
+    public EndpointImpl endpoint(Bus bus) {
+        EndpointImpl endpoint = new EndpointImpl(bus, weatherService());
+        endpoint.setAddress("/weather");
+        return endpoint;
+   }
+}
+// 엔드포인트는 EndpointImp 객체를 이용해 등록함. 이 객체는 (아파치 CXF가 제공한 cxf.xml) 파일을 임포트해 구성하는 CXF Bus를 필요로 하며, 스프링 빈인 weatherService를 구현체로 사용함. 서비스 주소는 address 프로퍼티에 지정함. 
+// 좀 전에 Initializer 클래스에서 CXF 서블릿을 루트 디렉터리(/)에 마운트했기 때문에 CXF weatherService 엔드포인트는 (애플리케이션 컨텍스트 루트가 /cxf이므로) /cxf/weather 이하의 경로로 액세스 할 수 있음.
+ 
+```
+
+# 스프링 JaxWsPortProxyFactoryBean을 이용해 웹 서비스 호출하기
+* 스프링은 SOAP WSDL 규약을 가져와 그 하부 서비스를 일반 스프링 빈처럼 다룰 수 있게 지원함.
+* JaxWsPortProxyFactoryBean 덕분에 가능한 일임. 
+* 다음은 JaxWsPortProxyFactoryBean을 이용해 weather라는 SOAP 서비스에 액세스하는 빈 코드 임.
+
+```java
+@Bean
+public JaxWsPortProxyFactoryBean weatherService() throws MalformedURLException {
+    JaxWsPortProxyFactoryBean weatherService = new JaxWsPortProxyFactoryBean();
+    weatherService.setServiceInterface(WeatherService.class);
+    weatherService.setWsdlDocumentUrl(new URL("http://localhost:8080/cxf/weather?WSDL"));
+    weatherService.setNamespaceUri("http://weather.springrecipes.apress.com/");
+    weatherService.setServiceName("weather");
+    weatherService.setPortName("WeatherServiceImplPort");
+    return weatherService;
+} 
+// weatherService라는 이름의 빈 인스턴스를 만들고 이를 사용해 그 하부 SOAP 서비스 메서드를 로컬에 있는 빈처럼(weatherService.getTemperatures(city, dates) 식으로) 호출 하는 것. JaxWsPortProxyFactoryBean은 지금부터 설명할 몇가지 필수 프로퍼티를 설정해야 함.
+// serviceInterface는 SOAP 호출할 서비스 인터페이스 임. 날씨 서비스라면 서버 측 구현 코드를 이용하게 될테니 결국 같은 코드임.
+// 서버 측 코드를 알 수 없는 SOAP 서비스라면 java2wsdl  같은 툴로 WSDL 규약에서 자바 인터페이스를 추출한 다음 액세스 해야 함. 클라이언트가 사용하는 // setServiceInterface에도 서버 측 구현체에 적용한 것과 같은 JAX-WS 애너테이션을 붙임.
+// wsdlDocumentUrl은 WSDL 규약의 위치를 나타내는 프로퍼티임. 예제에서는 CXF SOAP 엔드포인트를 가리키고 있음. JAX-WS JDK 엔드포인트든, WSDL 규약이든 어느 것이라도 이 프로퍼티에 지정하면 똑같이 액세스 할 수 있음.
+// namespaceUrl, serviceName, portName은 WSDL 규약 자체에 관한 프로퍼티임. WSDL 규약에서 네임스페이스, 서비스, 포트는 천차만별이기 때문에 스프링이 어떤 값을 이용해 서비스에 액세스하면 좋을지 귀띔해줘야 함. 
+// 날씨 WSDL 규약을 하나씩 잘 살펴보면 쉽게 값을 확인할 수 있음.
+```
+
+
+# CXF를 이용해 웹 서비스 호출하기
+* CXF를 이용해 웹 서비스 클라이언트를 작성
+* 서비스 인터페이스를 클래스패스에 잘 놓아두기만 하면 CXF 네임스페이스 지원 기능을 이용해 클라이언트를 생성할 수 있음.
+```java
+@Configuration
+@ImportResource("classpath:META-INF/cxf/cxf.xml")
+public class WeatherConfigCxfClient {
+   @Bean
+   public WeatherServiceClient weatherClient(WeatherService weatherService) {
+       return new WeatherServiceClient(weatherService);
+   }
+
+   @Bean
+   public WeatherService weatherServiceProxy() {
+      JaxWsProxyFactoryBean factory = new JaxWsProxyFactoryBean();
+      factory.setServiceClass(WeatherService.class);
+      factory.setAddress("http://localhost:8080/cxf/weather");
+      return (WeatherService) factory.create();
+   }
+}
+// @ImportResource("classpath:META-INF/cxf/cxf.xml") 를 붙여 아파치 CXF가 제공한 인프라 빈을 임포트함.
+// 클라이언트를 생성하려면 일단 JaxWsProxyFactoryBean을 만들고 이 빈을 이용할 서비스 클래스 및 접속할 주소에 넘김.
+// 이후 create() 메서드를 호출해 여느 WeatherService처럼 작동할 프록시를 생성함.
+// 앞 레시피 예제처럼 클라이언트를 WeatherServiceClient에 주입한 뒤 weatherService 레퍼런스를 이용해 weatherService.getTemperatures (city, dates) 식으로) 호출하면 됨. 
+```

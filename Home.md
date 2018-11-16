@@ -137,9 +137,9 @@
 * [레시피 12-4] 카우치베이스
 
 ## CHAPTER 13 스프링 자바 엔터프라이즈 서비스와 원격 기술
-* [레시피 13-1] 스프링 빈을 JVMX MBean으로 등록하기
-* [레시피 13-2] JMX 알림 주고 받기
-* [레시피 13-3] 스프링에서 원격 JMX MBean 엑세스하기
+* [[레시피 13-1] 스프링 빈을 JVMX MBean으로 등록하기](13_1)
+* [[레시피 13-2] JMX 알림 주고 받기](13_2)
+* [[레시피 13-3] 스프링에서 원격 JMX MBean 엑세스하기](13_3)
 * [[레시피 13-4] 스프링에서 이메일 보내기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-4%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EB%B3%B4%EB%82%B4%EA%B8%B0)
 * [[레시피 13-5] 스프링 쿼츠로 작업 스케줄링하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-5%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%BF%BC%EC%B8%A0%EB%A1%9C-%EC%9E%91%EC%97%85-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81%ED%95%98%EA%B8%B0)
 * [[레시피 13-6] 스프링에서 작업 스케줄링하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-6%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-%EC%9E%91%EC%97%85-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81%ED%95%98%EA%B8%B0)

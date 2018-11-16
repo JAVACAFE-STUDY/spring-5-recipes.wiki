@@ -17,7 +17,23 @@
 * SOAP은 XML을 근간으로 헤더와 바디를 조합하는 디자인 패턴으로 설계되어 있음. 
 * 헤더는 선택사항으로 반복이나 보안 및 트랜잭션을 정보로 하는 메타 정보를 가지고 있음. 바디 부분은 주요한 정보인 정보를 가지고 있음.
 # Apache CXF 
+* 오픈소스 서비스 프레임워크임. 웹 서비스를 구현하기 위한 오픈 소스 프레임워크로는 Apache CXF이외에도 Apache Axis2, Metro, Spring Web Service 등의 다양한 프로젝트가 존재함.
+* SOAP, REST/HTTP, XML/HTTP, CORBA 등의 다양한 프로토콜 바인딩을 지원
+* JSR(Java Specification Requests)에 규격화된 JAX-WS(Java API for XML Web Service), JAX-RS(Java API for Restful Web Service)와 같은 프로그래밍 API를 사용하여 서비스를 지원.
+* 다양한 데이터 바인딩 프레임워크와 연동이 가능(JAXB 2.X, Aegis, JIBX 등)
+* WSDL 생성을 지원(Java to WSDL, XSD to WSDL 등)
+* POJO를 이용한 웹 서비스 구축이 가능 
+* WS-Security, WS-Addressing 등 WS-* 관련 기반 기술을 지원
+
+#JAXB
+* JAXB(Java Architecture for XML Binding)는 자바 클래스를 XML로 표현하는 자바 API. 웹 서비스에서는 데이터 바인딩 역할을 수행함.
+* JAXB는 주로 두가지 기능이 있음. 자바 객체를 XML로 직렬화하는(Marshalling) 곳과 반대로 XML에서 자바 객체로 역직렬화(Unmarshalling) 것임.
+* 데이터 바인딩을 위한 오픈 소스 프레임워크로는 JiBX가 많이 사용 됨
+* CXF + JAXB로 연계하여 구축함 
+
 # JAX-WS 
+* 웹 서비스를 생성하는 자바 API로서, Java EE의 일부임. 다른 Java EE의 자바 API와 같이 JAX-WS는 Java SE 5에서 도입된 어노테이션(annotation)을 사용하여 웹서비스 클라이언트 및 모듈의 개발 및 배포를 쉽게 하고 있음.
+* 웹 서비스가 RPC타입에서 도큐먼트 타입으로 변경되는 것을 반영. JAX-RPC 2.0은 JAX-WS 2.O으로 변경됨.
 
 # 풀이
 JAX-WS 2.0의 전신은 JAX-RPC 1.1(XML 기반 웹 서비스용 자바 API) 임. 자바로 SOAP을 다룬다면 자바 EE 및 표준 JDK 모두 기꺼이 지원하는 JAX-WS가 가장 최신 표준임.

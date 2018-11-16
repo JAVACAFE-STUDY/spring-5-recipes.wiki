@@ -2,8 +2,7 @@
 웹 서비스(web service)는 네트워크 상에서 서로 다른 종류의 컴퓨터들 간에 상호작용을 하기 위한 소프트웨어 시스템. 웹 서비스는 서비스 지향적 분산 컴퓨팅 기술의 일종이다. 웹 서비스 프로토콜 스택은 SOAP, WSDL, UDDI 등으로 이루어진다. 모든 메시징에 XML이 사용되어 상호운용성이 높음.
 
 # 자바를 이용한 웹서비스 구축
-자바 언어, 특히 JSP (Java Server Pages), 자바 서블릿 기술에 익숙함을 가정. 간략하게 EJB(Enterprise Java Beans)와 웹 서비스 사이의 관계를 논하므로, EJB에 익숙하면 도움이될 것. 만약 이와같은 기술들에 대한 참고서가 필요하다면, 자바, JSP, 서블릿, EJB 관련 책들을 서점에서 많이 찾을 수 있을 것.
-또한 XML(Extensible Markup Language)이 웹 서비스를 다루는 모든 것 중에서도 핵심이라는 것을 알게 될 것임.
+자바 언어, 특히 JSP (Java Server Pages), 자바 서블릿 기술에 익숙함을 가정. 간략하게 EJB(Enterprise Java Beans)와 웹 서비스 사이의 관계를 논하므로, EJB에 익숙하면 도움이될 것. 또한 XML(Extensible Markup Language)이 웹 서비스를 다루는 모든 것 중에서도 핵심이라는 것을 알게 될 것임.
 
 # 과제 
 * SOAP는 상이한 플랫폼 간의 통신을 위한 엔터프라이즈 표준 기술임.

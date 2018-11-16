@@ -21,7 +21,7 @@
 * SOAP, REST/HTTP, XML/HTTP, CORBA 등의 다양한 프로토콜 바인딩을 지원
 * JSR(Java Specification Requests)에 규격화된 JAX-WS(Java API for XML Web Service), JAX-RS(Java API for Restful Web Service)와 같은 프로그래밍 API를 사용하여 서비스를 지원.
 * 다양한 데이터 바인딩 프레임워크와 연동이 가능(JAXB 2.X, Aegis, JIBX 등)
-* WSDL 생성을 지원(Java to WSDL, XSD to WSDL 등)
+* WSDL(Web Service Description Language) 생성을 지원(Java to WSDL, XSD to WSDL 등)
 * POJO를 이용한 웹 서비스 구축이 가능 
 * WS-Security, WS-Addressing 등 WS-* 관련 기반 기술을 지원
 

@@ -144,7 +144,7 @@
 * [[레시피 13-5] 스프링 쿼츠로 작업 스케줄링하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-5%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%BF%BC%EC%B8%A0%EB%A1%9C-%EC%9E%91%EC%97%85-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81%ED%95%98%EA%B8%B0)
 * [[레시피 13-6] 스프링에서 작업 스케줄링하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-6%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-%EC%9E%91%EC%97%85-%EC%8A%A4%EC%BC%80%EC%A4%84%EB%A7%81%ED%95%98%EA%B8%B0)
 * [[레시피 13-7] RMI로 서비스 표출/호출하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-7%5D-RMI%EB%A1%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%91%9C%EC%B6%9C-%ED%98%B8%EC%B6%9C%ED%95%98%EA%B8%B0)
-* [레시피 13-8] HTTP로 서비스 표출/호출하기
+* [[레시피 13-8] HTTP로 서비스 표출/호출하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-8%5D-HTTP%EB%A1%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%91%9C%EC%B6%9C-%ED%98%B8%EC%B6%9C%ED%95%98%EA%B8%B0)
 * [레시피 13-9] JAX-WS로 SOAP 웹서비스 표출/호출하기
 * [레시피 13-10] 규약우선 SOAP 웹서비스
 * [레시피 13-11] 스프링 웹 서비스로 SOAP 웹 서비스 표출/호출하기
@@ -157,4 +157,4 @@
 * [[레시피 14-4] 스프링에서 메시지 주도 POJO 생성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-14_4%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%A3%BC%EB%8F%84-POJO-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 * [[레시피 14-5] JMS 컨넥션 캐싱/폴링하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-14_5%5D-JMS-%EC%BB%A8%EB%84%A5%EC%85%98-%EC%BA%90%EC%8B%B1-%ED%8F%B4%EB%A7%81%ED%95%98%EA%B8%B0)
 * [[레시피 14-6] 스프링에서 AMQP 메시지 주고 받기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-14-6%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-AMQP-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%A3%BC%EA%B3%A0-%EB%B0%9B%EA%B8%B0)
-* [레시피 14-7] 스플링에서 카프카로 메시지 주고 받기
+* [레시피 14-7] 스프링에서 카프카로 메시지 주고 받기

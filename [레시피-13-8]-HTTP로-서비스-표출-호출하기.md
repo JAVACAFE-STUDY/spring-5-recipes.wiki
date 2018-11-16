@@ -12,8 +12,8 @@
 * 클라이언트 측에서는 HessianProxyFactoryBean, HttpInvokerProxyFactoryBean 같은 팩토리 빈을 구성해 원격 서비스에 대한 프록시 를 생성하며 원격 서비스를 마치 로컬 빈처럼 사용할 수 있음. 양쪽 모두 별다른 프로그램 없이 구성 코드 몇 줄만 추가하면 됨.
 
 # 풀이
-* HessianServiceExporter, HttpInvokerServiceExporter를 이용해 서비스를 익스포트하고 이렇게 표출된 서비스를
-* HessianProxyFactoryBean, HttpInvokerProxyFactorybean 같은 편의성 클래스로 사용하는 방법을 아래와 같이 살펴 봄
+* HessianServiceExporter, HttpInvokerServiceExporter를 이용해 서비스를 익스포트 함.
+* 이렇게 표출된 서비스를 HessianProxyFactoryBean, HttpInvokerProxyFactorybean 같은 편의성 클래스로 사용하는 방법을 아래와 같이 살펴봄.
 
 # 해시안 서비스 표출하기
 * 스프링 MVC로 간단한 웹 애플리케이션을 만들어 서비스를 배포함.

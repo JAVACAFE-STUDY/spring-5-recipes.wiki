@@ -1,8 +1,10 @@
 # 웹 서비스 
 ## 브라우저나 HTML중심의 WWW(World Wide Web)와 같은 웹이 아님. 
 ## 기술중 하나의 이름. 이기종간의 통신을 위한 것
-웹 서비스(web service)는 네트워크 상에서 서로 다른 종류의 컴퓨터들 간에 상호작용을 하기 위한 소프트웨어 시스템. 웹 서비스는 서비스 지향적 분산 컴퓨팅 기술의 일종이다. 웹 서비스 프로토콜 스택은 SOAP, WSDL, UDDI 등으로 이루어진다. 모든 메시징에 XML이 사용되어 상호운용성이 높음.
+웹 서비스(web service)는 네트워크 상에서 서로 다른 종류의 컴퓨터들 간에 상호작용을 하기 위한 소프트웨어 시스템. 웹 서비스는 서비스 지향적 분산 컴퓨팅 기술의 일종이다. 웹 서비스 프로토콜 스택은 SOAP, WSDL(Web Service Description Language), UDDI 등으로 이루어진다. 모든 메시징에 XML(개방형 데이터 교환 포맷)이 사용되어 상호운용성이 높음.
 
+* 웹서비스는 표준 인터넷 프로토콜을 통하여 접근 가능 하도록 프로그래밍된 어플리케이션 로직. 
+* 웹서비스는 CBD(Component-Based Development)와 Web 형태의최선의 결합이다
 
 # 자바를 이용한 웹서비스 구축
 자바 언어, 특히 JSP (Java Server Pages), 자바 서블릿 기술에 익숙함을 가정. 간략하게 EJB(Enterprise Java Beans)와 웹 서비스 사이의 관계를 논하므로, EJB에 익숙하면 도움이될 것. 또한 XML(Extensible Markup Language)이 웹 서비스를 다루는 모든 것 중에서도 핵심이라는 것을 알게 될 것임.
@@ -44,7 +46,7 @@
 
 # JAX-WS 
 * 웹 서비스를 생성하는 자바 API로서, Java EE의 일부임. 다른 Java EE의 자바 API와 같이 JAX-WS는 Java SE 5에서 도입된 어노테이션(annotation)을 사용하여 웹서비스 클라이언트 및 모듈의 개발 및 배포를 쉽게 하고 있음.
-* 웹 서비스가 RPC타입에서 도큐먼트 타입으로 변경되는 것을 반영. JAX-RPC 2.0은 JAX-WS 2.O으로 변경됨.
+* 웹 서비스가 RPC(Remote Procedure Call)타입에서 도큐먼트 타입으로 변경되는 것을 반영. JAX-RPC 2.0은 JAX-WS 2.O으로 변경됨.
 
 
 # 풀이

@@ -146,9 +146,9 @@
 * [[레시피 13-7] RMI로 서비스 표출/호출하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-7%5D-RMI%EB%A1%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%91%9C%EC%B6%9C-%ED%98%B8%EC%B6%9C%ED%95%98%EA%B8%B0)
 * [[레시피 13-8] HTTP로 서비스 표출/호출하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-8%5D-HTTP%EB%A1%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%91%9C%EC%B6%9C-%ED%98%B8%EC%B6%9C%ED%95%98%EA%B8%B0)
 * [[레시피 13-9] JAX-WS로 SOAP 웹서비스 표출/호출하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13-9%5D-JAX-WS%EB%A1%9C-SOAP-%EC%9B%B9%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%91%9C%EC%B6%9C-%ED%98%B8%EC%B6%9C%ED%95%98%EA%B8%B0)
-* [레시피 13-10] 규약우선 SOAP 웹서비스
-* [레시피 13-11] 스프링 웹 서비스로 SOAP 웹 서비스 표출/호출하기
-* [레시피 13-12] 스프링 웹 서비스와 XML 마샬링을 이용해 SOAP 웹서비스 개발하기
+* [[레시피 13_10] 규약우선 SOAP 웹서비스](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13_10%5D-%EA%B7%9C%EC%95%BD%EC%9A%B0%EC%84%A0-SOAP-%EC%9B%B9%EC%84%9C%EB%B9%84%EC%8A%A4)
+* [[레시피 13-11] 스프링 웹 서비스로 SOAP 웹 서비스 표출/호출하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13_11%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C-SOAP-%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%91%9C%EC%B6%9C-%ED%98%B8%EC%B6%9C%ED%95%98%EA%B8%B0)
+* [[레시피 13-12] 스프링 웹 서비스와 XML 마샬링을 이용해 SOAP 웹서비스 개발하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-13_12%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%99%80-XML-%EB%A7%88%EC%83%AC%EB%A7%81%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%B4-SOAP-%EC%9B%B9%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C%ED%95%98%EA%B8%B0)
 
 ## CHAPTER 14 스프링 메시징
 * [[레시피 14-1] 스프링에서 JMS 메시지 주고 받기](14_1)

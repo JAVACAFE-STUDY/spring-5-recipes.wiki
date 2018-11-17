@@ -1,10 +1,10 @@
 # 웹 서비스 
 ## 브라우저나 HTML중심의 WWW(World Wide Web)와 같은 웹이 아님. 
 ## 기술중 하나의 이름. 이기종간의 통신을 위한 것
-웹 서비스(web service)는 네트워크 상에서 서로 다른 종류의 컴퓨터들 간에 상호작용을 하기 위한 소프트웨어 시스템. 웹 서비스는 서비스 지향적 분산 컴퓨팅 기술의 일종이다. 웹 서비스 프로토콜 스택은 SOAP, WSDL(Web Service Description Language), UDDI 등으로 이루어진다. 모든 메시징에 XML(개방형 데이터 교환 포맷)이 사용되어 상호운용성이 높음.
+웹 서비스(web service)는 네트워크 상에서 서로 다른 종류의 컴퓨터들 간에 상호작용을 하기 위한 소프트웨어 시스템. 웹 서비스는 서비스 지향적 분산 컴퓨팅 기술의 일종이다. 웹 서비스 프로토콜 스택은 SOAP, WSDL(Web Service Description Language), UDDI(Universal Description, Discovery and Integration: 웹 서비스 관련 정보의 공개와 탐색을 위한 표준) 등으로 이루어진다. 모든 메시징에 XML(개방형 데이터 교환 포맷)이 사용되어 상호 운용성이 높음.
 
 * 웹서비스는 표준 인터넷 프로토콜을 통하여 접근 가능 하도록 프로그래밍된 어플리케이션 로직. 
-* 웹서비스는 CBD(Component-Based Development)와 Web 형태의최선의 결합이다
+* 웹서비스는 CBD(Component-Based Development)와 Web 형태의 최선의 결합이다
 
 # 자바를 이용한 웹서비스 구축
 자바 언어, 특히 JSP (Java Server Pages), 자바 서블릿 기술에 익숙함을 가정. 간략하게 EJB(Enterprise Java Beans)와 웹 서비스 사이의 관계를 논하므로, EJB에 익숙하면 도움이될 것. 또한 XML(Extensible Markup Language)이 웹 서비스를 다루는 모든 것 중에서도 핵심이라는 것을 알게 될 것임.

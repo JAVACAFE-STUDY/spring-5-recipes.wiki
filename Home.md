@@ -95,7 +95,7 @@
 * [[레시피 9-0]](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-0%5D)
 * [[레시피 9 1] JDBC 템플릿으로 DB 수정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-1%5D-JDBC-%ED%85%9C%ED%94%8C%EB%A6%BF%EC%9C%BC%EB%A1%9C-DB-%EC%88%98%EC%A0%95%ED%95%98%EA%B8%B0)
 * [[레시피 9 2] JDBC 템플릿으로 DB 조회하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-9-2%5D-JDBC-%ED%85%9C%ED%94%8C%EB%A6%BF%EC%9C%BC%EB%A1%9C-DB-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
-* [레시피 9-3] JDBC 템플릿을 간단하게 생성하기
+* [[레시피 9-3] JDBC 템플릿을 간단하게 생성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/JDBC-%ED%85%9C%ED%94%8C%EB%A6%BF%EC%9D%84-%EA%B0%84%EB%8B%A8%ED%95%98%EA%B2%8C-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 * [레시피 9-4] JDBC 템플릿에서 기명 매개변수 사용하기
 * [[레시피 9-5] 스프링 JDBC 프레임워크 예외 처라히기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-JDBC-%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC-%EC%98%88%EC%99%B8-%EC%B2%98%EB%9D%BC%ED%9E%88%EA%B8%B0)
 * [[레시피 9-6] ORM 프레임 워크 활용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/ORM-%ED%94%84%EB%A0%88%EC%9E%84-%EC%9B%8C%ED%81%AC-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)

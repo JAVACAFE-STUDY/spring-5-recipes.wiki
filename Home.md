@@ -133,7 +133,7 @@
 ## CHAPTER 12 스프링 NoSQL
 * [[레시피 12-1] 몽고디비](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-12-1%5D-%EB%AA%BD%EA%B3%A0%EB%94%94%EB%B9%84)
 * [[레시피 12-2] 레디스](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-12-2%5D-%EB%A0%88%EB%94%94%EC%8A%A4)
-* [레시피 12-3] Neo4j
+* [[레시피 12-3] Neo4j](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/Neo4j)
 * [레시피 12-4] 카우치베이스
 
 ## CHAPTER 13 스프링 자바 엔터프라이즈 서비스와 원격 기술

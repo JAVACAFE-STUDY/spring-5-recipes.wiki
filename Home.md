@@ -134,7 +134,7 @@
 * [[레시피 12-1] 몽고디비](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-12-1%5D-%EB%AA%BD%EA%B3%A0%EB%94%94%EB%B9%84)
 * [[레시피 12-2] 레디스](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-12-2%5D-%EB%A0%88%EB%94%94%EC%8A%A4)
 * [[레시피 12-3] Neo4j](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/Neo4j)
-* [레시피 12-4] 카우치베이스
+* [[레시피 12-4] 카우치베이스](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EC%B9%B4%EC%9A%B0%EC%B9%98%EB%B2%A0%EC%9D%B4%EC%8A%A4)
 
 ## CHAPTER 13 스프링 자바 엔터프라이즈 서비스와 원격 기술
 * [[레시피 13-1] 스프링 빈을 JVMX MBean으로 등록하기](13_1)
@@ -157,7 +157,7 @@
 * [[레시피 14-4] 스프링에서 메시지 주도 POJO 생성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-14_4%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%A3%BC%EB%8F%84-POJO-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
 * [[레시피 14-5] JMS 컨넥션 캐싱/폴링하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-14_5%5D-JMS-%EC%BB%A8%EB%84%A5%EC%85%98-%EC%BA%90%EC%8B%B1-%ED%8F%B4%EB%A7%81%ED%95%98%EA%B8%B0)
 * [[레시피 14-6] 스프링에서 AMQP 메시지 주고 받기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-14-6%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-AMQP-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%A3%BC%EA%B3%A0-%EB%B0%9B%EA%B8%B0)
-* [레시피 14-7] 스프링에서 카프카로 메시지 주고 받기
+* [[레시피 14-7] 스프링에서 카프카로 메시지 주고 받기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-%EC%B9%B4%ED%94%84%EC%B9%B4%EB%A1%9C-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%A3%BC%EA%B3%A0-%EB%B0%9B%EA%B8%B0)
 
 
 ## CHAPTER 15 스프링 인티그레이션

@@ -178,8 +178,8 @@
 * [레시피 16-3] 스프링 MVC 컨트롤러에 대한 단위 테스트 작성하기
 * [레시피 16-4] 통합 테스트 시 애플리케이션 컨텍스트 관리하기
 * [레시피 16-5] 통합 테스트에 테스트 픽스처 관리하기
-* [레시피 16-6] 통합 테스트 트랜잭션 관리하기
-* [레시피 16-7] 통합 테스트에서 DB 엑세스하기
-* [레시피 16-8] 스프링 공통 테스트 애너테이션 활용하기
-* [레시피 16-9] 스프링 MVC 컨트롤러에 대한 통합 테스트 작성하기
-* [레시피 16-10] REST 클라이언트에 대한 통합 테스트 작성하기
+* [[레시피 16-6] 통합 테스트 트랜잭션 관리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-16-6%5D-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
+* [[레시피 16-7] 통합 테스트에서 DB 엑세스하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-16-7%5D-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%97%90%EC%84%9C-DB-%EC%97%91%EC%84%B8%EC%8A%A4%ED%95%98%EA%B8%B0)
+* [[레시피 16-8] 스프링 공통 테스트 애너테이션 활용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-16-8%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EA%B3%B5%ED%86%B5-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%95%A0%EB%84%88%ED%85%8C%EC%9D%B4%EC%85%98-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
+* [[레시피 16-9] 스프링 MVC 컨트롤러에 대한 통합 테스트 작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-16-9%5D-%EC%8A%A4%ED%94%84%EB%A7%81-MVC-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
+* [[레시피 16-10] REST 클라이언트에 대한 통합 테스트 작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-16-10%5D-REST-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)

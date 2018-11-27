@@ -174,7 +174,7 @@
 
 ## CHAPTER 16 스프링 테스트
 * [[레시피 16-1] Junit과 TestNG로 단웨 테스트 작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-16-1%5D-Junit%EA%B3%BC-TestNG%EB%A1%9C-%EB%8B%A8%EC%9B%A8-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0) 
-* [레시피 16-2] 단위/통합 테스트 작성하기
+* [[레시피 16-2] 단위/통합 테스트 작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-16-2%5D-%EB%8B%A8%EC%9C%84-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 * [레시피 16-3] 스프링 MVC 컨트롤러에 대한 단위 테스트 작성하기
 * [레시피 16-4] 통합 테스트 시 애플리케이션 컨텍스트 관리하기
 * [레시피 16-5] 통합 테스트에 테스트 픽스처 관리하기

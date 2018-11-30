@@ -76,7 +76,8 @@ public class SimpleInterestCalculatorJUnit4Tests {
 
 # TestNG 테스트 작성하기
 * 전용 클래스와 애너테이션 타입을 사용하는 차이만 있을뿐 JUnit 테스트와 다르지 않음
-* TestNG 
+* TestNG의 특장점은 데이터 주도 테스트를 기본으로 지원함
+* 데이터 세트는 @DataProvider를 붙인 데이터 공급자 메서드가 제공함  
 <pre>
 package com.apress.springrecipes.bank;
 
@@ -156,7 +157,7 @@ public class SimpleInterestCalculatorTestNGTests {
     }
 
 }
-
+// calculate() 메서드는 1회 illegalCalculate() 메서드는 3회 실행됨 
+// 데이터 공급자 illegal은 세 데이터 세트를 반환함 
 
 </pre>
-

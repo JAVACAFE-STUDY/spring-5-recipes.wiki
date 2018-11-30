@@ -113,9 +113,9 @@
 * [[레시피 10-5] @Transcational을 붙여 선언적으로 트랜잭션 관리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-5%5D-@Transcational%EC%9D%84-%EB%B6%99%EC%97%AC-%EC%84%A0%EC%96%B8%EC%A0%81%EC%9C%BC%EB%A1%9C-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 * [[레시피 10-6] 트랜잭션 전달 속성 설정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-6%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%A0%84%EB%8B%AC-%EC%86%8D%EC%84%B1-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 * [[레시피 10-7] 트랜잭션 격리 속성 설정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-7%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B2%A9%EB%A6%AC-%EC%86%8D%EC%84%B1-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
-* [레시피 10-8] 트랜잭션 롤백 속성 설정하기
-* [레시피 10-9] 트랜잭션 타임아웃, 읽기 전용 속성 설정하기
-* [레시피 10-10] 로드타임 의빙을 이용해 트랜잭션 관리하기
+* [[레시피 10-8] 트랜잭션 롤백 속성 설정하기](10_8)
+* [[레시피 10-9] 트랜잭션 타임아웃, 읽기 전용 속성 설정하기](10_9)
+* [[레시피 10-10] 로드타임 의빙을 이용해 트랜잭션 관리하기](10_10)
 
 
 ## CHAPTER 11 스프링 배치

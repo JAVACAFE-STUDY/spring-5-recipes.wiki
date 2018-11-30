@@ -192,4 +192,4 @@
 * [레시피 B-4] 커스텀 키 생성기 구성하기
 * [레시피 B-5] 캐시 객체 추가/삭제하기
 * [레시피 B-6] 트랜잭션이 걸린 리소스의 캐시 동기화하기
-* [레시피 B-7] 레디스를 캐시 공급자로 활용하기
+* [[레시피 B-7] 레디스를 캐시 공급자로 활용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-B-7%5D-%EB%A0%88%EB%94%94%EC%8A%A4%EB%A5%BC-%EC%BA%90%EC%8B%9C-%EA%B3%B5%EA%B8%89%EC%9E%90%EB%A1%9C-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)

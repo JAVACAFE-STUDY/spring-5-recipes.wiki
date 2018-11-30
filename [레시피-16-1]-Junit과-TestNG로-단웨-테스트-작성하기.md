@@ -37,3 +37,38 @@ public class SimpleInterestCalculator implements InterestCalculator {
     }
 }
 </pre>
+
+# JUnit 테스트 작성하기 
+* 테스트 케이스는 public 메서드에 @Test를 붙인 메서드 입니다. 테스트 데이터는 @Before 메서드에 설정하고 테스트가 끝나면 @After 메서드에서 리소스를 해제함 
+* 모든 테스트 케이스 전후에 꼭 한번만 실행할 로직은 @BeforeClass/@AfterClass를 붙인 public static 메서드에 구현함 
+* JUnit 테스트 케이스를 컴파일, 실행하려면 클래스 패스에 라이브러리 추가 
+<pre>
+package com.apress.springrecipes.bank;
+
+import static org.junit.Assert.assertEquals;
+
+import org.junit.Before;
+import org.junit.Test;
+
+public class SimpleInterestCalculatorJUnit4Tests {
+
+    private InterestCalculator interestCalculator;
+
+    @Before
+    public void init() {
+        interestCalculator = new SimpleInterestCalculator();
+        interestCalculator.setRate(0.05);
+    }
+
+    @Test
+    public void calculate() {
+        double interest = interestCalculator.calculate(10000, 2);
+        assertEquals(interest, 1000.0, 0);
+    }
+
+    @Test(expected = IllegalArgumentException.class)
+    public void illegalCalculate() {
+        interestCalculator.calculate(-10000, 2);
+    }
+}
+</pre>

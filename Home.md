@@ -183,3 +183,13 @@
 * [[레시피 16-8] 스프링 공통 테스트 애너테이션 활용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-16-8%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EA%B3%B5%ED%86%B5-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%95%A0%EB%84%88%ED%85%8C%EC%9D%B4%EC%85%98-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
 * [[레시피 16-9] 스프링 MVC 컨트롤러에 대한 통합 테스트 작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-16-9%5D-%EC%8A%A4%ED%94%84%EB%A7%81-MVC-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
 * [[레시피 16-10] REST 클라이언트에 대한 통합 테스트 작성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-16-10%5D-REST-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%B5%ED%95%A9-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
+
+## Appendix A. 클라우드에 배포하기
+## Appendix B. 캐싱
+* [레시피 B-1] Ehcache로 캐싱 구현하기
+* [레시피 B-2] 스프링 캐시 추상화를 이용해 캐시 적용하기
+* [레시피 B-3] AOP를 이용해 선언적으로 캐싱 구현하기
+* [레시피 B-4] 커스텀 키 생성기 구성하기
+* [레시피 B-5] 캐시 객체 추가/삭제하기
+* [레시피 B-6] 트랜잭션이 걸린 리소스의 캐시 동기화하기
+* [레시피 B-7] 레디스를 캐시 공급자로 활용하기

@@ -188,7 +188,7 @@
 ## Appendix B. 캐싱
 * [[레시피 B-1] Ehcache로 캐싱 구현하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/Ehcache%EB%A1%9C-%EC%BA%90%EC%8B%B1-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 * [[레시피 B-2] 스프링 캐시 추상화를 이용해 캐시 적용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%BA%90%EC%8B%9C-%EC%B6%94%EC%83%81%ED%99%94%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EC%BA%90%EC%8B%9C-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
-* [레시피 B-3] AOP를 이용해 선언적으로 캐싱 구현하기
+* [[레시피 B-3] AOP를 이용해 선언적으로 캐싱 구현하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/AOP%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EC%84%A0%EC%96%B8%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%BA%90%EC%8B%B1-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 * [레시피 B-4] 커스텀 키 생성기 구성하기
 * [레시피 B-5] 캐시 객체 추가/삭제하기
 * [레시피 B-6] 트랜잭션이 걸린 리소스의 캐시 동기화하기

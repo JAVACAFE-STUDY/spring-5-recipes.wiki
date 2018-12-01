@@ -161,11 +161,11 @@
 
 
 ## CHAPTER 15 스프링 인티그레이션
-* [레시피 15-1] 서로다른 두 시스템 연계하기
-* [레시피 15-2] JMS를 이용해서 두 시스템 연계하기
-* [레시피 15-3] 스프링 인티그레이션 메시지에 컨텍스트 정보 얻기
-* [레시피 15-4] 파일시스템 사용해서 시스템 연계하기
-* [레시피 15-5] 메시지 형변환하기
+* [[레시피 15-1] 서로다른 두 시스템 연계하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-15_1%5D-%EC%84%9C%EB%A1%9C%EB%8B%A4%EB%A5%B8-%EB%91%90-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%97%B0%EA%B3%84%ED%95%98%EA%B8%B0)
+* [[레시피 15-2] JMS를 이용해서 두 시스템 연계하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-15_2%5D-JMS%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%EB%91%90-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%97%B0%EA%B3%84%ED%95%98%EA%B8%B0)
+* [[레시피 15-3] 스프링 인티그레이션 메시지에 컨텍스트 정보 얻기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-15_3%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%9D%B8%ED%8B%B0%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EB%A9%94%EC%8B%9C%EC%A7%80%EC%97%90-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%A0%95%EB%B3%B4-%EC%96%BB%EA%B8%B0)
+* [[레시피 15-4] 파일시스템 사용해서 시스템 연계하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-15_4%5D-%ED%8C%8C%EC%9D%BC%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%84%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%97%B0%EA%B3%84%ED%95%98%EA%B8%B0)
+* [[레시피 15-5] 메시지 형변환하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-15_5%5D-%EB%A9%94%EC%8B%9C%EC%A7%80-%ED%98%95%EB%B3%80%ED%99%98%ED%95%98%EA%B8%B0)
 * [[레시피 15-6] 스프링 인티그레이션을 이용해서 예외 처리하기](15_6)
 * [[레시피 15-7] 스필리터와 애그리게이터로 연계 분기 처리하기](15_7)
 * [[레시피 15-8] 라우터를 이용해 조건부 라우팅하기](15_8)

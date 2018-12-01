@@ -42,7 +42,7 @@ public class SimpleInterestCalculator implements InterestCalculator {
 * 테스트 케이스는 public 메서드에 @Test를 붙인 메서드 입니다. 테스트 데이터는 @Before 메서드에 설정하고 테스트가 끝나면 @After 메서드에서 리소스를 해제함 
 * 모든 테스트 케이스 전후에 꼭 한번만 실행할 로직은 @BeforeClass/@AfterClass를 붙인 public static 메서드에 구현함 
 * JUnit 테스트 케이스를 컴파일, 실행하려면 클래스 패스에 라이브러리 추가 
-<pre>
+```java
 package com.apress.springrecipes.bank;
 
 import static org.junit.Assert.assertEquals;
@@ -71,7 +71,7 @@ public class SimpleInterestCalculatorJUnit4Tests {
         interestCalculator.calculate(-10000, 2);
     }
 }
-</pre>
+```
 
 
 # TestNG 테스트 작성하기

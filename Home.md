@@ -31,7 +31,7 @@
 * [[레시피 2-20] AspectJ 애스펙트를 로드 타임 위빙하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-2_20-AspectJ-%EC%95%A0%EC%8A%A4%ED%8E%99%ED%8A%B8%EB%A5%BC-%EB%A1%9C%EB%93%9C-%ED%83%80%EC%9E%84-%EC%9C%84%EB%B9%99%ED%95%98%EA%B8%B0)
 * [[레시피 2-21] 스프링에서 AspectJ 애스펙트 구성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-2-21%5D-%EC%8A%A4%ED%94%84%EB%A7%81%EC%97%90%EC%84%9C-AspectJ-%EC%95%A0%EC%8A%A4%ED%8E%99%ED%8A%B8-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
 * [[레시피 2-22] AOP를 이용해 POJO를 도메인 객체에 주입하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-2-22%5D-AOP%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-POJO%EB%A5%BC-%EB%8F%84%EB%A9%94%EC%9D%B8-%EA%B0%9D%EC%B2%B4%EC%97%90-%EC%A3%BC%EC%9E%85%ED%95%98%EA%B8%B0)
-* [[레시피 2-23] 스프링 TaskExecutor로 동시성 적용하기]()
+* [[레시피 2-23] 스프링 TaskExecutor로 동시성 적용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-2-23%5D-%EC%8A%A4%ED%94%84%EB%A7%81-TaskExecutor%EB%A1%9C-%EB%8F%99%EC%8B%9C%EC%84%B1-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 * [[레시피 2-24] POJO끼리 애플리케이션 이벤트 주고받기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-2-24%5D-POJO%EB%81%BC%EB%A6%AC-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A3%BC%EA%B3%A0%EB%B0%9B%EA%B8%B0)
 
 ## CHAPTER 3 스프링 MVC

@@ -6,7 +6,7 @@
 * @Test, public 메서드를 테스트 케이스로 실행하는건 같음.
 
 # 풀이 
-<pre>
+```java
 // 이자 계산기 인터페이스 정의 
 package com.apress.springrecipes.bank;
 
@@ -15,9 +15,9 @@ public interface InterestCalculator {
     void setRate(double rate);
     double calculate(double amount, double year);
 }
-</pre>
+```
 
-<pre>
+```java
 // 이자 계산기 구현 
 package com.apress.springrecipes.bank;
 
@@ -36,13 +36,13 @@ public class SimpleInterestCalculator implements InterestCalculator {
         return amount * year * rate;
     }
 }
-</pre>
+```
 
 # JUnit 테스트 작성하기 
 * 테스트 케이스는 public 메서드에 @Test를 붙인 메서드 입니다. 테스트 데이터는 @Before 메서드에 설정하고 테스트가 끝나면 @After 메서드에서 리소스를 해제함 
 * 모든 테스트 케이스 전후에 꼭 한번만 실행할 로직은 @BeforeClass/@AfterClass를 붙인 public static 메서드에 구현함 
 * JUnit 테스트 케이스를 컴파일, 실행하려면 클래스 패스에 라이브러리 추가 
-<pre>
+```java
 package com.apress.springrecipes.bank;
 
 import static org.junit.Assert.assertEquals;
@@ -71,14 +71,14 @@ public class SimpleInterestCalculatorJUnit4Tests {
         interestCalculator.calculate(-10000, 2);
     }
 }
-</pre>
+```
 
 
 # TestNG 테스트 작성하기
 * 전용 클래스와 애너테이션 타입을 사용하는 차이만 있을뿐 JUnit 테스트와 다르지 않음
 * TestNG의 특장점은 데이터 주도 테스트를 기본으로 지원함
 * 데이터 세트는 @DataProvider를 붙인 데이터 공급자 메서드가 제공함  
-<pre>
+```java
 package com.apress.springrecipes.bank;
 
 import static org.testng.Assert.assertEquals;
@@ -108,9 +108,9 @@ public class SimpleInterestCalculatorTestNGTests {
     }
 
 }
-</pre>
+```
 
-<pre>
+```java
 package com.apress.springrecipes.bank;
 
 import static org.testng.Assert.assertEquals;
@@ -160,4 +160,4 @@ public class SimpleInterestCalculatorTestNGTests {
 // calculate() 메서드는 1회 illegalCalculate() 메서드는 3회 실행됨 
 // 데이터 공급자 illegal은 세 데이터 세트를 반환함 
 
-</pre>
+```

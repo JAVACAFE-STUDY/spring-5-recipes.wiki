@@ -41,9 +41,9 @@
 * [[레시피 3-4] 유저 로케일 해석하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-3_4-%EC%9C%A0%EC%A0%80-%EB%A1%9C%EC%BC%80%EC%9D%BC-%ED%95%B4%EC%84%9D%ED%95%98%EA%B8%B0)
 * [[레시피 3-5] 로케일별 텍스트 메시지 외부화하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-3_5-%EB%A1%9C%EC%BC%80%EC%9D%BC%EB%B3%84-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%A9%94%EC%8B%9C%EC%A7%80-%EC%99%B8%EB%B6%80%ED%99%94%ED%95%98%EA%B8%B0)
 * [[레시피 3-6] 이름으로 뷰 해석하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-3_6-%EC%9D%B4%EB%A6%84%EC%9C%BC%EB%A1%9C-%EB%B7%B0-%ED%95%B4%EC%84%9D%ED%95%98%EA%B8%B0)
-* [레시피 3-7] 뷰와 콘텐트 협상 활용하기
-* [레시피 3-8] 뷰에 예외 매핑하기
-* [레시피 3-9] 컨트롤러에서 폼 처리하기
+* [[레시피 3-7] 뷰와 콘텐트 협상 활용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B레시피-3-7%5D-뷰와-콘텐트-협상-활용하기)
+* [[레시피 3-8] 뷰에 예외 매핑하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B레시피-3-8%5D-뷰에-예외-매핑하기)
+* [[레시피 3-9] 컨트롤러에서 폼 처리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B레시피-3-9%5D-컨트롤러에서-폼-처리하기)
 * [[레시피 3-10] 마법사 폼 컨트롤러로 다중 페이지 폼 처리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-3_10%5D-%EB%A7%88%EB%B2%95%EC%82%AC-%ED%8F%BC-%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC%EB%A1%9C-%EB%8B%A4%EC%A4%91-%ED%8E%98%EC%9D%B4%EC%A7%80-%ED%8F%BC-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0)
 * [[레시피 3-11] 표준 애너테이션(JSR-303)으로 빈 검증하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-3_11%5D-%ED%91%9C%EC%A4%80-%EC%95%A0%EB%84%88%ED%85%8C%EC%9D%B4%EC%85%98(JSR-303)%EC%9C%BC%EB%A1%9C-%EB%B9%88-%EA%B2%80%EC%A6%9D%ED%95%98%EA%B8%B0)
 * [[레시피 3-12] 엑셀 및 PDF 뷰 생성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-3_12%5D-%EC%97%91%EC%85%80-%EB%B0%8F-PDF-%EB%B7%B0-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0)
@@ -113,9 +113,9 @@
 * [[레시피 10-5] @Transcational을 붙여 선언적으로 트랜잭션 관리하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-5%5D-@Transcational%EC%9D%84-%EB%B6%99%EC%97%AC-%EC%84%A0%EC%96%B8%EC%A0%81%EC%9C%BC%EB%A1%9C-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B4%80%EB%A6%AC%ED%95%98%EA%B8%B0)
 * [[레시피 10-6] 트랜잭션 전달 속성 설정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-6%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%A0%84%EB%8B%AC-%EC%86%8D%EC%84%B1-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 * [[레시피 10-7] 트랜잭션 격리 속성 설정하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-10-7%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EA%B2%A9%EB%A6%AC-%EC%86%8D%EC%84%B1-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
-* [레시피 10-8] 트랜잭션 롤백 속성 설정하기
-* [레시피 10-9] 트랜잭션 타임아웃, 읽기 전용 속성 설정하기
-* [레시피 10-10] 로드타임 의빙을 이용해 트랜잭션 관리하기
+* [[레시피 10-8] 트랜잭션 롤백 속성 설정하기](10_8)
+* [[레시피 10-9] 트랜잭션 타임아웃, 읽기 전용 속성 설정하기](10_9)
+* [[레시피 10-10] 로드타임 의빙을 이용해 트랜잭션 관리하기](10_10)
 
 
 ## CHAPTER 11 스프링 배치
@@ -161,11 +161,11 @@
 
 
 ## CHAPTER 15 스프링 인티그레이션
-* [레시피 15-1] 서로다른 두 시스템 연계하기
-* [레시피 15-2] JMS를 이용해서 두 시스템 연계하기
-* [레시피 15-3] 스프링 인티그레이션 메시지에 컨텍스트 정보 얻기
-* [레시피 15-4] 파일시스템 사용해서 시스템 연계하기
-* [레시피 15-5] 메시지 형변환하기
+* [[레시피 15-1] 서로다른 두 시스템 연계하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-15_1%5D-%EC%84%9C%EB%A1%9C%EB%8B%A4%EB%A5%B8-%EB%91%90-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%97%B0%EA%B3%84%ED%95%98%EA%B8%B0)
+* [[레시피 15-2] JMS를 이용해서 두 시스템 연계하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-15_2%5D-JMS%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%EB%91%90-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%97%B0%EA%B3%84%ED%95%98%EA%B8%B0)
+* [[레시피 15-3] 스프링 인티그레이션 메시지에 컨텍스트 정보 얻기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-15_3%5D-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%9D%B8%ED%8B%B0%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EB%A9%94%EC%8B%9C%EC%A7%80%EC%97%90-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%A0%95%EB%B3%B4-%EC%96%BB%EA%B8%B0)
+* [[레시피 15-4] 파일시스템 사용해서 시스템 연계하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-15_4%5D-%ED%8C%8C%EC%9D%BC%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%84%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%97%B0%EA%B3%84%ED%95%98%EA%B8%B0)
+* [[레시피 15-5] 메시지 형변환하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-15_5%5D-%EB%A9%94%EC%8B%9C%EC%A7%80-%ED%98%95%EB%B3%80%ED%99%98%ED%95%98%EA%B8%B0)
 * [[레시피 15-6] 스프링 인티그레이션을 이용해서 예외 처리하기](15_6)
 * [[레시피 15-7] 스필리터와 애그리게이터로 연계 분기 처리하기](15_7)
 * [[레시피 15-8] 라우터를 이용해 조건부 라우팅하기](15_8)
@@ -189,7 +189,7 @@
 * [[레시피 B-1] Ehcache로 캐싱 구현하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/Ehcache%EB%A1%9C-%EC%BA%90%EC%8B%B1-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 * [[레시피 B-2] 스프링 캐시 추상화를 이용해 캐시 적용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%BA%90%EC%8B%9C-%EC%B6%94%EC%83%81%ED%99%94%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EC%BA%90%EC%8B%9C-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 * [[레시피 B-3] AOP를 이용해 선언적으로 캐싱 구현하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/AOP%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EC%84%A0%EC%96%B8%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%BA%90%EC%8B%B1-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
-* [레시피 B-4] 커스텀 키 생성기 구성하기
-* [레시피 B-5] 캐시 객체 추가/삭제하기
+* [레시피 B_4 커스텀 키 생성기 구성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-B_4-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%82%A4-%EC%83%9D%EC%84%B1%EA%B8%B0-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
+* [[레시피 B-5] 캐시 객체 추가/삭제하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-B_5-%EC%BA%90%EC%8B%9C-%EA%B0%9D%EC%B2%B4-%EC%B6%94%EA%B0%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)
 * [레시피 B-6] 트랜잭션이 걸린 리소스의 캐시 동기화하기
 * [[레시피 B-7] 레디스를 캐시 공급자로 활용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-B-7%5D-%EB%A0%88%EB%94%94%EC%8A%A4%EB%A5%BC-%EC%BA%90%EC%8B%9C-%EA%B3%B5%EA%B8%89%EC%9E%90%EB%A1%9C-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)

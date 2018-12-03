@@ -191,5 +191,5 @@
 * [[레시피 B-3] AOP를 이용해 선언적으로 캐싱 구현하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/AOP%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EC%84%A0%EC%96%B8%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%BA%90%EC%8B%B1-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0)
 * [레시피 B_4 커스텀 키 생성기 구성하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-B_4-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%82%A4-%EC%83%9D%EC%84%B1%EA%B8%B0-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
 * [[레시피 B-5] 캐시 객체 추가/삭제하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%EB%A0%88%EC%8B%9C%ED%94%BC-B_5-%EC%BA%90%EC%8B%9C-%EA%B0%9D%EC%B2%B4-%EC%B6%94%EA%B0%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)
-* [레시피 B-6] 트랜잭션이 걸린 리소스의 캐시 동기화하기
+* [[레시피 B-6] 트랜잭션이 걸린 리소스의 캐시 동기화하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-B-6%5D-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98%EC%9D%B4-%EA%B1%B8%EB%A6%B0-%EB%A6%AC%EC%86%8C%EC%8A%A4%EC%9D%98-%EC%BA%90%EC%8B%9C-%EB%8F%99%EA%B8%B0%ED%99%94%ED%95%98%EA%B8%B0)
 * [[레시피 B-7] 레디스를 캐시 공급자로 활용하기](https://github.com/JAVACAFE-STUDY/spring-5-recipes/wiki/%5B%EB%A0%88%EC%8B%9C%ED%94%BC-B-7%5D-%EB%A0%88%EB%94%94%EC%8A%A4%EB%A5%BC-%EC%BA%90%EC%8B%9C-%EA%B3%B5%EA%B8%89%EC%9E%90%EB%A1%9C-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
